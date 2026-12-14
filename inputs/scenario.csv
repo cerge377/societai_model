@@ -1,0 +1,8 @@
+parameter;label;symbol;value;min;max;unit;description;source;confidence
+error_rate;Error rate of the AI system;e;0.2;0.1;0.3;share;Share of the AI system's planning output that is wrong;Scenario brief ch. 5;low
+repair_duration;Repair duration after detection;T;10;5;21;days;Days from detection until the AI system is repaired (the repair can only start once the cause is known);Scenario brief ch. 4 (detected day 4, fixed day 14);low
+recovery_speed;Recovery speed after fix;k;0.3;0.15;0.5;share per day;Share of the remaining gap to normal closed per day after the fix;Own placeholder (back to normal around day 20);low
+fallback_capacity_intact;Fallback capacity, intact skills;f;0.8;0.6;0.95;share;Fallback capacity with intact skills (counterfactual);Scenario brief ch. 5;low
+detection_day_intact;Detection day, intact skills;t_d;1;1;2;day;Detection day with intact skills (counterfactual);Scenario brief ch. 5;low
+switch_share_many;Switching share, many providers;s;0.6;0.4;0.8;share;Switching share with many providers (counterfactual);Scenario brief ch. 5;low
+switch_time_many;Switching time, many providers;t_s;3;1;5;days;Switching time with many providers (counterfactual);Scenario brief ch. 5;low

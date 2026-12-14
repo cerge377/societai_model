@@ -1,0 +1,13 @@
+parameter;label;symbol;value;min;max;unit;description;source;confidence
+region_farms;Dairy farms in the region;;3800;;;farms;Dairy farms in the region;Scenario brief ch. 4 (LKV Baden-Wuerttemberg);medium
+milk_per_day;Milk per farm and day;;1500;1000;2000;kg per farm and day;Milk produced by the average farm;5700 t / 3800 farms;medium
+tank_days;Milk tank capacity;;2;1.5;3;days of milk;Milk tank capacity;Scenario brief ch. 4 and 5;low
+start_tank_days;Milk in tank at the start;;1;0;2;days of milk;Milk in the tank when the failure starts (average over a collection cycle every second day);Own placeholder;low
+milk_price;Milk price;;0.50;0.40;0.60;EUR per kg;Farm-gate milk price;Placeholder;low
+ai_share;AI share of dairy planning;a;0.7;0.5;0.9;share;Share of the dairy's planning that runs on the AI system;Scenario brief ch. 5;low
+fallback_capacity;Fallback capacity, expected;f;0.3;0.1;0.5;share;Share of AI-dependent work staff can do by hand (expected level around 2029: eroded skills);Scenario brief ch. 5;low
+fallback_ramp_up;Ramp-up time of fallback;r;3;2;5;days;Days until manual fallback reaches full capacity;Scenario brief ch. 5;low
+detection_day;Detection day, expected;t_d;4;2;7;day;Day the cause of the failure is recognized (expected level: eroded skills);Scenario brief ch. 4;low
+switch_share;Switching share, expected;s;0.1;0;0.3;share;Share of AI-dependent work that can move to another AI system (expected level: few providers);Scenario brief ch. 5;low
+switch_time;Switching time, expected;t_s;7;3;14;days;Days after detection until switching works (expected level: few providers);Own placeholder;low
+spare_capacity;Spare truck capacity after fix;;0.2;0.1;0.3;share;Extra truck capacity after the fix, to clear backlogs;Own placeholder;low
