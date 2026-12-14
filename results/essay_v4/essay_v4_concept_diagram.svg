@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="691.2pt" viewBox="0 0 792 691.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:52:13.801346</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 691.2 
+L 792 691.2 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 169.67808 189.94176 
+L 398.97792 189.94176 
+Q 410.8896 189.94176 410.8896 181.315584 
+L 410.8896 123.088896 
+Q 410.8896 114.46272 398.97792 114.46272 
+L 169.67808 114.46272 
+Q 157.7664 114.46272 157.7664 123.088896 
+L 157.7664 181.315584 
+Q 157.7664 189.94176 169.67808 189.94176 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #741b47; stroke: #741b47; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 556.80768 181.85472 
+L 741.43872 181.85472 
+Q 753.3504 181.85472 753.3504 173.228544 
+L 753.3504 131.175936 
+Q 753.3504 122.54976 741.43872 122.54976 
+L 556.80768 122.54976 
+Q 544.896 122.54976 544.896 131.175936 
+L 544.896 173.228544 
+Q 544.896 181.85472 556.80768 181.85472 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #f2f2f2; stroke: #999999; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 50.56128 340.89984 
+L 250.08192 340.89984 
+Q 261.9936 340.89984 261.9936 332.273664 
+L 261.9936 301.003776 
+Q 261.9936 292.3776 250.08192 292.3776 
+L 50.56128 292.3776 
+Q 38.6496 292.3776 38.6496 301.003776 
+L 38.6496 332.273664 
+Q 38.6496 340.89984 50.56128 340.89984 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #f2f2f2; stroke: #999999; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 318.57408 340.89984 
+L 518.09472 340.89984 
+Q 530.0064 340.89984 530.0064 332.273664 
+L 530.0064 301.003776 
+Q 530.0064 292.3776 518.09472 292.3776 
+L 318.57408 292.3776 
+Q 306.6624 292.3776 306.6624 301.003776 
+L 306.6624 332.273664 
+Q 306.6624 340.89984 318.57408 340.89984 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #f2f2f2; stroke: #999999; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 39.39408 472.98816 
+L 529.26192 472.98816 
+Q 541.1736 472.98816 541.1736 464.361984 
+L 541.1736 395.352576 
+Q 541.1736 386.7264 529.26192 386.7264 
+L 39.39408 386.7264 
+Q 27.4824 386.7264 27.4824 395.352576 
+L 27.4824 464.361984 
+Q 27.4824 472.98816 39.39408 472.98816 
+L 39.39408 472.98816 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke-dasharray: 1.2,2.4; stroke-dashoffset: 0; stroke: #999999; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 50.56128 464.90112 
+L 250.08192 464.90112 
+Q 261.9936 464.90112 261.9936 456.274944 
+L 261.9936 403.439616 
+Q 261.9936 394.81344 250.08192 394.81344 
+L 50.56128 394.81344 
+Q 38.6496 394.81344 38.6496 403.439616 
+L 38.6496 456.274944 
+Q 38.6496 464.90112 50.56128 464.90112 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #f2f2f2; stroke: #999999; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 318.57408 464.90112 
+L 518.09472 464.90112 
+Q 530.0064 464.90112 530.0064 456.274944 
+L 530.0064 403.439616 
+Q 530.0064 394.81344 518.09472 394.81344 
+L 318.57408 394.81344 
+Q 306.6624 394.81344 306.6624 403.439616 
+L 306.6624 456.274944 
+Q 306.6624 464.90112 318.57408 464.90112 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #f2f2f2; stroke: #999999; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 162.23328 572.72832 
+L 406.42272 572.72832 
+Q 418.3344 572.72832 418.3344 564.102144 
+L 418.3344 532.832256 
+Q 418.3344 524.20608 406.42272 524.20608 
+L 162.23328 524.20608 
+Q 150.3216 524.20608 150.3216 532.832256 
+L 150.3216 564.102144 
+Q 150.3216 572.72832 162.23328 572.72832 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #f2f2f2; stroke: #999999; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 162.23328 642.816 
+L 406.42272 642.816 
+Q 418.3344 642.816 418.3344 634.189824 
+L 418.3344 602.919936 
+Q 418.3344 594.29376 406.42272 594.29376 
+L 162.23328 594.29376 
+Q 150.3216 594.29376 150.3216 602.919936 
+L 150.3216 634.189824 
+Q 150.3216 642.816 162.23328 642.816 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #f2f2f2; stroke: #999999; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 284.328 594.29376 
+Q 284.328 583.51104 284.328 573.958157 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 282.128 578.358157 
+L 284.328 573.958157 
+L 286.528 578.358157 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 284.328 524.20608 
+Q 284.328 512.07552 284.328 499.94496 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 284.328 499.94496 
+Q 217.3248 499.94496 150.3216 499.94496 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 150.3216 499.94496 
+Q 150.3216 482.42304 150.3216 466.130957 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 148.1216 470.530957 
+L 150.3216 466.130957 
+L 152.5216 470.530957 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 284.328 499.94496 
+Q 351.3312 499.94496 418.3344 499.94496 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 418.3344 499.94496 
+Q 418.3344 482.42304 418.3344 466.130957 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 416.1344 470.530957 
+L 418.3344 466.130957 
+L 420.5344 470.530957 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 263.223437 429.85728 
+Q 284.328 429.85728 305.432563 429.85728 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 267.623437 432.05728 
+L 263.223437 429.85728 
+L 267.623437 427.65728 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 301.032563 427.65728 
+L 305.432563 429.85728 
+L 301.032563 432.05728 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 150.3216 394.81344 
+Q 150.3216 367.85664 150.3216 342.129677 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 148.1216 346.529677 
+L 150.3216 342.129677 
+L 152.5216 346.529677 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 418.3344 394.81344 
+Q 418.3344 367.85664 418.3344 342.129677 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 416.1344 346.529677 
+L 418.3344 342.129677 
+L 420.5344 346.529677 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 541.1736 429.85728 
+Q 565.3692 429.85728 589.5648 429.85728 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 589.5648 429.85728 
+Q 589.5648 326.0736 589.5648 222.28992 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 589.5648 222.28992 
+Q 477.8928 222.28992 366.2208 222.28992 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 366.2208 222.28992 
+Q 366.2208 206.11584 366.2208 191.171597 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 364.0208 195.571597 
+L 366.2208 191.171597 
+L 368.4208 195.571597 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 544.896 152.20224 
+Q 477.8928 152.20224 412.119437 152.20224 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 416.519437 154.40224 
+L 412.119437 152.20224 
+L 416.519437 150.00224 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #999999; stroke: #999999; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 150.3216 292.3776 
+Q 150.3216 241.15968 150.3216 191.171597 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke-dasharray: 4.4,3.3; stroke-dashoffset: 0; stroke: #888888; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 148.1216 195.571597 
+L 150.3216 191.171597 
+L 152.5216 195.571597 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #888888; stroke-dasharray: 4.4,3.3; stroke-dashoffset: 0; stroke: #888888; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 418.3344 292.3776 
+Q 418.3344 274.85568 418.3344 257.33376 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke-dasharray: 4.4,3.3; stroke-dashoffset: 0; stroke: #888888; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 418.3344 257.33376 
+Q 369.9432 257.33376 321.552 257.33376 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke-dasharray: 4.4,3.3; stroke-dashoffset: 0; stroke: #888888; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 321.552 257.33376 
+Q 321.552 223.63776 321.552 191.171597 
+" clip-path="url(#p7e931e0c9c)" style="fill: none; stroke-dasharray: 4.4,3.3; stroke-dashoffset: 0; stroke: #888888; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 319.352 195.571597 
+L 321.552 191.171597 
+L 323.752 195.571597 
+z
+" clip-path="url(#p7e931e0c9c)" style="fill: #888888; stroke-dasharray: 4.4,3.3; stroke-dashoffset: 0; stroke: #888888; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="284.328" y="141.822399" transform="rotate(-0 284.328 141.822399)">Institutional failure</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="284.328" y="156.848081" transform="rotate(-0 284.328 156.848081)">institutions can no longer respond</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="284.328" y="170.865617" transform="rotate(-0 284.328 170.865617)">measurable damage</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #434343" x="649.1232" y="141.18822" transform="rotate(-0 649.1232 141.18822)">AI goes wrong, silently</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="649.1232" y="156.957331" transform="rotate(-0 649.1232 156.957331)">unintended behavior</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="649.1232" y="170.974718" transform="rotate(-0 649.1232 170.974718)">or a flawed update</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #434343" x="150.3216" y="312.831124" transform="rotate(-0 150.3216 312.831124)">Power concentration</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="150.3216" y="328.293329" transform="rotate(-0 150.3216 328.293329)">leverage for AI controllers</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #434343" x="418.3344" y="312.831124" transform="rotate(-0 418.3344 312.831124)">Gradual disempowerment</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="418.3344" y="328.402579" transform="rotate(-0 418.3344 328.402579)">humans less able to act</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #434343" x="150.3216" y="419.040916" transform="rotate(-0 150.3216 419.040916)">Provider dependence</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="150.3216" y="434.612222" transform="rotate(-0 150.3216 434.612222)">few providers behind</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="150.3216" y="448.629758" transform="rotate(-0 150.3216 448.629758)">many AI systems</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #434343" x="418.3344" y="419.040916" transform="rotate(-0 418.3344 419.040916)">Capability dependence</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="418.3344" y="434.612371" transform="rotate(-0 418.3344 434.612371)">skills fade as</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="418.3344" y="448.629907" transform="rotate(-0 418.3344 448.629907)">AI takes over the work</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #434343" x="284.328" y="544.505776" transform="rotate(-0 284.328 544.505776)">Dependence on AI</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="284.328" y="560.23091" transform="rotate(-0 284.328 560.23091)">critical work runs on AI systems</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #434343" x="284.328" y="614.593456" transform="rotate(-0 284.328 614.593456)">Pressure to adopt AI</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="284.328" y="630.31859" transform="rotate(-0 284.328 630.31859)">economic and competitive</text>
+   </g>
+   <g id="text_21">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #888888" x="284.328" y="415.300608" transform="rotate(-0 284.328 415.300608)">reinforce</text>
+   </g>
+   <g id="text_22">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #888888" x="159.25536" y="370.55232" transform="rotate(-0 159.25536 370.55232)">feeds</text>
+   </g>
+   <g id="text_23">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #888888" x="427.26816" y="370.55232" transform="rotate(-0 427.26816 370.55232)">feeds</text>
+   </g>
+   <g id="text_24">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #888888" transform="translate(600.732 328.07462)">both together, when</text>
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #888888" transform="translate(600.732 337.138214)">AI goes wrong</text>
+   </g>
+   <g id="text_25">
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #888888" transform="translate(161.4888 258.20544)">made visible and</text>
+    <text style="font-style: italic; font-size: 9.5px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #888888" transform="translate(161.4888 267.050534)">measurable here</text>
+   </g>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 9px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #741b47" x="39.6" y="31.104" transform="rotate(-0 39.6 31.104)">the socieTAI</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 9px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #999999" x="91.423125" y="31.104" transform="rotate(-0 91.423125 31.104)"> – an independent research project on societal preparedness</text>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #999999" x="39.6" y="72.576" transform="rotate(-0 39.6 72.576)">One pathway leads to both risks, and a failure makes it measurable</text>
+  </g>
+  <g id="text_29">
+   <text style="font-style: italic; font-size: 9px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #888888" x="39.6" y="670.464" transform="rotate(-0 39.6 670.464)">Solid arrows: what feeds what. Dashed arrows: where the risks become visible.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7e931e0c9c">
+   <rect x="23.76" y="103.68" width="744.48" height="539.136"/>
+  </clipPath>
+ </defs>
+</svg>

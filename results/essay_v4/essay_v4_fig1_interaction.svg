@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="475.2pt" viewBox="0 0 720 475.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:52:13.902168</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 475.2 
+L 720 475.2 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 57.6 394.416 
+L 698.4 394.416 
+L 698.4 95.04 
+L 57.6 95.04 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 96.048 394.416 
+L 195.372 394.416 
+L 195.372 348.254265 
+L 96.048 348.254265 
+z
+" clip-path="url(#p8ba02b565d)" style="fill: #888888"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 256.248 394.416 
+L 355.572 394.416 
+L 355.572 297.896008 
+L 256.248 297.896008 
+z
+" clip-path="url(#p8ba02b565d)" style="fill: #888888"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 496.548 394.416 
+L 595.872 394.416 
+L 595.872 122.256 
+L 496.548 122.256 
+z
+" clip-path="url(#p8ba02b565d)" style="fill: #741b47"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #434343" transform="translate(109.443516 406.045687)">Few providers</text>
+      <text style="font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #434343" transform="translate(130.321172 416.287719)">alone</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #434343" transform="translate(274.907187 406.045687)">Eroded skills</text>
+      <text style="font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #434343" transform="translate(290.521172 416.287375)">alone</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #434343" transform="translate(534.340312 406.045687)">Both</text>
+      <text style="font-size: 11px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #434343" transform="translate(523.291328 416.287375)">together</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="text_4">
+     <text style="font-size: 10px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: middle; fill: #434343" x="51.45" y="244.728" transform="rotate(-90 51.45 244.728)">Extra damage compared with many providers and intact skills</text>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <path d="M 256.248 251.734272 
+L 595.872 251.734272 
+" clip-path="url(#p8ba02b565d)" style="fill: none; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #434343"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 57.6 394.416 
+L 57.6 95.04 
+" style="fill: none; stroke: #999999; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 57.6 394.416 
+L 698.4 394.416 
+" style="fill: none; stroke: #999999; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #434343" transform="translate(607.086 249.814116)">the two</text>
+    <text style="font-size: 10px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #434343" transform="translate(607.086 259.124741)">added up</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #741b47" transform="translate(607.086 180.304824)">extra damage</text>
+    <text style="font-size: 10px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #741b47" transform="translate(607.086 189.845449)">from the</text>
+    <text style="font-size: 10px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; fill: #741b47" transform="translate(607.086 199.156074)">combination</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 600.678 248.612897 
+Q 600.678 186.995199 600.678 125.3775 
+" style="fill: none; stroke: #741b47; stroke-linecap: round"/>
+    <path d="M 602.678 244.612897 
+L 600.678 248.612897 
+L 598.678 244.612897 
+" style="fill: none; stroke: #741b47; stroke-linecap: round"/>
+    <path d="M 598.678 129.3775 
+L 600.678 125.3775 
+L 602.678 129.3775 
+" style="fill: none; stroke: #741b47; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 9px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #741b47" x="36" y="21.384" transform="rotate(-0 36 21.384)">the socieTAI</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 9px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #999999" x="87.823125" y="21.384" transform="rotate(-0 87.823125 21.384)"> – an independent research project on societal preparedness</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #999999" x="36" y="49.896" transform="rotate(-0 36 49.896)">Together, the two dependencies cause more than the sum</text>
+  </g>
+  <g id="text_10">
+   <text style="font-style: italic; font-size: 9px; font-family: 'Century Gothic', 'TeX Gyre Adventor', 'Avenir', 'Futura', 'Arial', sans-serif; text-anchor: start; fill: #888888" x="36" y="460.944" transform="rotate(-0 36 460.944)">Illustrative run of a rough simulation model: shows the mechanism, not the size of real damage.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8ba02b565d">
+   <rect x="57.6" y="95.04" width="640.8" height="299.376"/>
+  </clipPath>
+ </defs>
+</svg>
