@@ -11,7 +11,7 @@ The model is built to answer two questions:
 
 ## Status
 
-**Version 0.1, an early prototype.** It contains three of the five planned modules, in their simplest form:
+**Version 0.3, an early prototype.** Version 0.3 reads all parameters from input files (`inputs/`), starts with a realistic tank level, repairs the AI system a fixed time after detection, and adds a first sensitivity analysis (one-at-a-time screening and an f × s grid). Version 0.2 runs the model under the four variants of the scenario brief (few or many providers, eroded or intact skills) and splits the price of dependency into a breadth effect, a depth effect and their interaction. Version 0.1 is kept for reference. Both contain three of the five planned modules, in their simplest form:
 
 | Module | What it does | In v0.1 |
 |---|---|---|
@@ -31,27 +31,28 @@ All parameter values are **placeholders**. Results are illustrative, not forecas
    ```
 2. Run the model:
    ```
-   python model/silent_failure_model_v01.py
+   python model/silent_failure_model_v03.py
    ```
 3. The script prints a summary and saves a daily table (CSV) and a chart (PNG) next to itself.
 
-To test a different assumption, change the values in the parameter block at the top of the script.
+To test a different assumption, change the values in `inputs/inputs_germany.csv` (country-specific values) or `inputs/scenario.csv` (the failure and the comparison cases). Both open in Excel (separator: semicolon). A US version only needs an `inputs_us.csv` and one changed line (`COUNTRY_FILE`) in the script.
 
 ## Contents
 
 | Folder | Contents |
 |---|---|
-| `model/` | The model code |
-| `results/` | Results of each version: daily table and chart |
-| `docs/` | Assumptions log: every parameter and simplification, with its source and confidence |
+| `inputs/` | Parameter values with ranges, units, sources and confidence |
+| `model/` | The model code; `essay_figures_v4.py` reproduces the essay figures from version 0.3 |
+| `results/` | Results of each version: daily tables, charts and sensitivity runs; `results/essay_v4/` holds the figures for the essay (PNG and SVG) |
+| `docs/` | Assumptions log: simplifications and open issues |
 
 ## Roadmap
 
-1. Run the four variants (few or many providers, eroded or intact skills)
+1. ~~Run the four variants (few or many providers, eroded or intact skills)~~ done in v0.2
 2. Add feed and animal sales on the farm, with the feed supplier as a second institution
 3. Add logistics, retail and administration, and the links between them
 4. Add households
 5. Complete the damage module
 6. Add countermeasures, their costs and the probability of a failure
-7. Monte Carlo simulation and sensitivity analysis
+7. Monte Carlo simulation and full sensitivity analysis (a first screening is in v0.3)
 8. Replace key placeholders with real data; transfer to the United States
