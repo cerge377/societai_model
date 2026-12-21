@@ -11,7 +11,7 @@ The model is built to answer two questions:
 
 ## Status
 
-**Version 0.3, an early prototype.** Version 0.3 reads all parameters from input files (`inputs/`), starts with a realistic tank level, repairs the AI system a fixed time after detection, and adds a first sensitivity analysis (one-at-a-time screening and an f × s grid). Version 0.2 runs the model under the four variants of the scenario brief (few or many providers, eroded or intact skills) and splits the price of dependency into a breadth effect, a depth effect and their interaction. Version 0.1 is kept for reference. Both contain three of the five planned modules, in their simplest form:
+**Version 0.7, an early prototype.** Version 0.7 tests stop rules set in advance: switch off once the observed share of wrong output exceeds a trigger agreed before the failure. It compares them with case-by-case decisions and with the best decision in hindsight, tests rules set with a wrong harm estimate, and lets only part of the wrong output be noticed (more with skills). Robustness: `docs/robustness_v07.md`. **Version 0.6.** Version 0.6 lets institutions decide during the failure, with a stop rule based on what they believe: they may misjudge the harm, hesitate to switch off (status-quo bias) and act with a delay. It measures the cost of misjudgment against the best switch-off day in hindsight, with a global robustness check (`docs/robustness_v06.md`). **Version 0.5.** Version 0.5 counts harm from wrong output, not only lost output, and computes the *tolerated deterioration*: the error level at which switching a faulty AI system off becomes cheaper than keeping it. It adds a global robustness check (all parameters varied together) and the analytical conditions behind the main conclusions (`docs/analytical_conditions_v05.md`). **Version 0.4.** Version 0.4 adds three things: a choice of response after detection (switch the faulty AI system off, keep it running, or keep part of it and check it), errors that get worse over time (the misalignment case), and a deliberate cut-off as a second trigger next to the silent failure. It also reports elasticities as a standard output. Version 0.3 reads all parameters from input files (`inputs/`), starts with a realistic tank level, repairs the AI system a fixed time after detection, and adds a first sensitivity analysis (one-at-a-time screening and an f × s grid). Version 0.2 runs the model under the four variants of the scenario brief (few or many providers, eroded or intact skills) and splits the price of dependency into a breadth effect, a depth effect and their interaction. Version 0.1 is kept for reference. Both contain three of the five planned modules, in their simplest form:
 
 | Module | What it does | In v0.1 |
 |---|---|---|
@@ -31,7 +31,9 @@ All parameter values are **placeholders**. Results are illustrative, not forecas
    ```
 2. Run the model:
    ```
-   python model/silent_failure_model_v03.py
+   python model/analyses_v05.py
+   python model/analyses_v06.py
+   python model/analyses_v07.py
    ```
 3. The script prints a summary and saves a daily table (CSV) and a chart (PNG) next to itself.
 
