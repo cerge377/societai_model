@@ -1,0 +1,22 @@
+parameter;label;symbol;elasticity_main_damage;elasticity_interaction
+ai_share;AI share of dairy planning;a;1,3004389353385866;1,1851934165524565
+milk_per_day;Milk per farm and day;;0,9999942772446077;0,9999876529490931
+milk_price;Milk price;;0,9999942772446077;0,9999876529490931
+repair_duration;Repair duration after detection;T;0,9013339742819365;1,2964403452235418
+fallback_capacity;Fallback capacity, expected;f;-0,4699526728129059;-0,13884258744798808
+tank_days;Milk tank capacity;;-0,4292066544199701;0,1852057636033633
+start_tank_days;Milk in tank at the start;;0,21460332720998504;0,0
+error_rate;Error rate of the AI system;e;0,12017786323759162;0,0
+detection_day;Detection day, expected;t_d;0,12017786323759098;-1,4036971727922363e-15
+recovery_speed;Recovery speed after fix;k;-0,07788670088874398;-0,16804336284278512
+switch_time;Switching time, expected;t_s;0,07511116452349477;0,0
+switch_share;Switching share, expected;s;-0,06652703143509536;-0,046301440900840825
+fallback_ramp_up;Ramp-up time of fallback;r;0,06601198344979121;-1,4036971727922363e-15
+spare_capacity;Spare truck capacity after fix;;-0,06438099816299551;-0,13890432270252248
+fallback_capacity_intact;Fallback capacity, intact skills;f;0,0;1,8150164833129605
+detection_day_intact;Detection day, intact skills;t_d;0,0;0,17594547542319514
+switch_share_many;Switching share, many providers;s;0,0;1,3612623624847202
+switch_time_many;Switching time, many providers;t_s;0,0;-0,6482201726117716
+check_effort;Effort to check AI output;c;0,0;0,0
+cutoff_duration;Cut-off duration;D;0,0;0,0
+cutoff_switch_factor;Alternatives left in a cut-off;;0,0;0,0
