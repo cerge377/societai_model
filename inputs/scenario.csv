@@ -6,3 +6,17 @@ fallback_capacity_intact;Fallback capacity, intact skills;f;0.8;0.6;0.95;share;F
 detection_day_intact;Detection day, intact skills;t_d;1;1;2;day;Detection day with intact skills (counterfactual);Scenario brief ch. 5;low
 switch_share_many;Switching share, many providers;s;0.6;0.4;0.8;share;Switching share with many providers (counterfactual);Scenario brief ch. 5;low
 switch_time_many;Switching time, many providers;t_s;3;1;5;days;Switching time with many providers (counterfactual);Scenario brief ch. 5;low
+error_growth;Error growth per day;g;0;0;0.2;share per day;Daily growth of the AI system's error rate (0 = constant errors, above 0 = a system that gets worse: the misalignment case);Own placeholder;low
+check_effort;Effort to check AI output;c;0.25;0.1;0.5;share;Staff effort to check one unit of AI output, relative to doing that unit by hand;Own placeholder;low
+cutoff_duration;Cut-off duration;D;14;7;28;days;Days a deliberate cut-off lasts before access returns;Own placeholder;low
+warning_days;Advance warning before a cut-off;w;0;0;14;days;Days of notice before a cut-off starts (staff can start ramping up);Own placeholder;low
+cutoff_switch_factor;Alternatives left in a cut-off;;0.5;0;1;share;Share of the switching options that stay available in a cut-off (a cut-off may hit several providers at once);Own placeholder;low
+harm_per_error;Harm per wrong output;h;1;0;5;multiple of the value of the affected work;Extra damage from each unit of work the faulty AI system gets wrong, beyond the lost output itself (e.g. spoiled loads, broken cold chains, wasted truck runs). High values stand for serious or irreversible harm;Own placeholder (0 = only lost output, as in v0.4);low
+harm_perception_base;Harm seen without skills;;0.2;0;0.5;share;Share of the true harm per wrong output that an institution without fallback skills recognizes. Perceived share = base + (1 - base) x fallback capacity, so it rises with skills;Own placeholder;low
+harm_perception_fixed;Harm seen, independent of skills;;0.5;0.2;1;share;Share of the true harm recognized when perception does not depend on skills (comparison case only);Own placeholder;low
+status_quo_bias;Status-quo bias;;1.25;1;2;multiple;Weight on the visible cost of switching off compared with the diffuse harm of carrying on (1 = no bias);Own placeholder;low
+decision_lag;Decision lag;;1;0;3;days;Days between crossing the stop threshold and actually switching off;Own placeholder;low
+error_observation_base;Wrong output noticed without skills;;0.3;0.1;0.6;share;Share of the actual wrong output that an institution without fallback skills notices after detection. Noticed share = base + (1 - base) x fallback capacity, so it rises with skills;Own placeholder;low
+error_observation_fixed;Wrong output noticed, independent of skills;;0.6;0.3;1;share;Share of the actual wrong output noticed when noticing does not depend on skills (comparison case only);Own placeholder;low
+rule_lag;Implementation lag of a stop rule;;0;0;1;days;Days between the stop rule being triggered and the system being switched off;Own placeholder;low
+planning_harm_factor;Harm estimate at planning time;;1;0.25;4;multiple of the true harm;Harm per wrong output as estimated when the stop rule is set, relative to the true harm (1 = correct, below 1 = underestimated, above 1 = overestimated);Own placeholder;low
