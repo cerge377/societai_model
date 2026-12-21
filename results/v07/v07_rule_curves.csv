@@ -1,0 +1,757 @@
+skills;error_growth;observation;harm_per_error;method;damage_days;extra_days_vs_best;off_day
+eroded;0,0;tied to skills;0,0;best;0,96;0,0;
+eroded;0,0;tied to skills;0,0;case_by_case;0,96;0,0;
+eroded;0,0;tied to skills;0,0;rule;0,96;0,0;
+eroded;0,0;tied to skills;0,0;rule_calibrated;0,96;0,0;
+eroded;0,0;tied to skills;0,0;rule_harm_x0.5;0,96;0,0;
+eroded;0,0;tied to skills;0,0;rule_harm_x2;0,96;0,0;
+eroded;0,0;tied to skills;0,25;best;1,45;0,0;
+eroded;0,0;tied to skills;0,25;case_by_case;1,45;0,0;
+eroded;0,0;tied to skills;0,25;rule;1,45;0,0;
+eroded;0,0;tied to skills;0,25;rule_calibrated;1,45;0,0;
+eroded;0,0;tied to skills;0,25;rule_harm_x0.5;1,45;0,0;
+eroded;0,0;tied to skills;0,25;rule_harm_x2;1,45;0,0;
+eroded;0,0;tied to skills;0,5;best;1,94;0,0;
+eroded;0,0;tied to skills;0,5;case_by_case;1,94;0,0;
+eroded;0,0;tied to skills;0,5;rule;1,94;0,0;
+eroded;0,0;tied to skills;0,5;rule_calibrated;1,94;0,0;
+eroded;0,0;tied to skills;0,5;rule_harm_x0.5;1,94;0,0;
+eroded;0,0;tied to skills;0,5;rule_harm_x2;1,94;0,0;
+eroded;0,0;tied to skills;0,75;best;2,43;0,0;
+eroded;0,0;tied to skills;0,75;case_by_case;2,43;0,0;
+eroded;0,0;tied to skills;0,75;rule;2,43;0,0;
+eroded;0,0;tied to skills;0,75;rule_calibrated;2,43;0,0;
+eroded;0,0;tied to skills;0,75;rule_harm_x0.5;2,43;0,0;
+eroded;0,0;tied to skills;0,75;rule_harm_x2;2,43;0,0;
+eroded;0,0;tied to skills;1,0;best;2,92;0,0;
+eroded;0,0;tied to skills;1,0;case_by_case;2,92;0,0;
+eroded;0,0;tied to skills;1,0;rule;2,92;0,0;
+eroded;0,0;tied to skills;1,0;rule_calibrated;2,92;0,0;
+eroded;0,0;tied to skills;1,0;rule_harm_x0.5;2,92;0,0;
+eroded;0,0;tied to skills;1,0;rule_harm_x2;2,92;0,0;
+eroded;0,0;tied to skills;1,25;best;3,41;0,0;
+eroded;0,0;tied to skills;1,25;case_by_case;3,41;0,0;
+eroded;0,0;tied to skills;1,25;rule;3,41;0,0;
+eroded;0,0;tied to skills;1,25;rule_calibrated;3,41;0,0;
+eroded;0,0;tied to skills;1,25;rule_harm_x0.5;3,41;0,0;
+eroded;0,0;tied to skills;1,25;rule_harm_x2;3,41;0,0;
+eroded;0,0;tied to skills;1,5;best;3,9;0,0;
+eroded;0,0;tied to skills;1,5;case_by_case;3,9;0,0;
+eroded;0,0;tied to skills;1,5;rule;3,9;0,0;
+eroded;0,0;tied to skills;1,5;rule_calibrated;3,9;0,0;
+eroded;0,0;tied to skills;1,5;rule_harm_x0.5;3,9;0,0;
+eroded;0,0;tied to skills;1,5;rule_harm_x2;3,9;0,0;
+eroded;0,0;tied to skills;1,75;best;4,39;0,0;
+eroded;0,0;tied to skills;1,75;case_by_case;4,39;0,0;
+eroded;0,0;tied to skills;1,75;rule;4,39;0,0;
+eroded;0,0;tied to skills;1,75;rule_calibrated;4,39;0,0;
+eroded;0,0;tied to skills;1,75;rule_harm_x0.5;4,39;0,0;
+eroded;0,0;tied to skills;1,75;rule_harm_x2;4,39;0,0;
+eroded;0,0;tied to skills;2,0;best;4,88;0,0;
+eroded;0,0;tied to skills;2,0;case_by_case;4,88;0,0;
+eroded;0,0;tied to skills;2,0;rule;4,88;0,0;
+eroded;0,0;tied to skills;2,0;rule_calibrated;5,7797600000000005;0,8997600000000008;4,0
+eroded;0,0;tied to skills;2,0;rule_harm_x0.5;4,88;0,0;
+eroded;0,0;tied to skills;2,0;rule_harm_x2;4,88;0,0;
+eroded;0,0;tied to skills;2,25;best;5,37;0,0;
+eroded;0,0;tied to skills;2,25;case_by_case;5,37;0,0;
+eroded;0,0;tied to skills;2,25;rule;5,37;0,0;
+eroded;0,0;tied to skills;2,25;rule_calibrated;5,919760000000001;0,5497600000000008;4,0
+eroded;0,0;tied to skills;2,25;rule_harm_x0.5;5,37;0,0;
+eroded;0,0;tied to skills;2,25;rule_harm_x2;5,37;0,0;
+eroded;0,0;tied to skills;2,5;best;5,849760000000001;0,0;6,0
+eroded;0,0;tied to skills;2,5;case_by_case;5,86;0,010239999999999175;
+eroded;0,0;tied to skills;2,5;rule;5,86;0,010239999999999175;
+eroded;0,0;tied to skills;2,5;rule_calibrated;6,059760000000001;0,21;4,0
+eroded;0,0;tied to skills;2,5;rule_harm_x0.5;5,86;0,010239999999999175;
+eroded;0,0;tied to skills;2,5;rule_harm_x2;6,059760000000001;0,21;4,0
+eroded;0,0;tied to skills;2,75;best;6,059760000000001;0,0;6,0
+eroded;0,0;tied to skills;2,75;case_by_case;6,35;0,29023999999999917;
+eroded;0,0;tied to skills;2,75;rule;6,35;0,29023999999999917;
+eroded;0,0;tied to skills;2,75;rule_calibrated;6,19976;0,14;4,0
+eroded;0,0;tied to skills;2,75;rule_harm_x0.5;6,35;0,29023999999999917;
+eroded;0,0;tied to skills;2,75;rule_harm_x2;6,19976;0,14;4,0
+eroded;0,0;tied to skills;3,0;best;6,269760000000001;0,0;5,0
+eroded;0,0;tied to skills;3,0;case_by_case;6,839999999999999;0,570239999999998;
+eroded;0,0;tied to skills;3,0;rule;6,839999999999999;0,570239999999998;
+eroded;0,0;tied to skills;3,0;rule_calibrated;6,339760000000001;0,07;4,0
+eroded;0,0;tied to skills;3,0;rule_harm_x0.5;6,839999999999999;0,570239999999998;
+eroded;0,0;tied to skills;3,0;rule_harm_x2;6,339760000000001;0,07;4,0
+eroded;0,0;tied to skills;3,25;best;6,4447600000000005;0,0;5,0
+eroded;0,0;tied to skills;3,25;case_by_case;7,33;0,8852399999999991;
+eroded;0,0;tied to skills;3,25;rule;7,33;0,8852399999999991;
+eroded;0,0;tied to skills;3,25;rule_calibrated;6,479760000000001;0,035;4,0
+eroded;0,0;tied to skills;3,25;rule_harm_x0.5;7,33;0,8852399999999991;
+eroded;0,0;tied to skills;3,25;rule_harm_x2;6,479760000000001;0,035;4,0
+eroded;0,0;tied to skills;3,5;best;6,619760000000001;0,0;4,0
+eroded;0,0;tied to skills;3,5;case_by_case;7,82;1,200239999999999;
+eroded;0,0;tied to skills;3,5;rule;7,82;1,200239999999999;
+eroded;0,0;tied to skills;3,5;rule_calibrated;6,619760000000001;0,0;4,0
+eroded;0,0;tied to skills;3,5;rule_harm_x0.5;7,82;1,200239999999999;
+eroded;0,0;tied to skills;3,5;rule_harm_x2;6,619760000000001;0,0;4,0
+eroded;0,0;tied to skills;3,75;best;6,759760000000001;0,0;4,0
+eroded;0,0;tied to skills;3,75;case_by_case;8,31;1,5502399999999992;
+eroded;0,0;tied to skills;3,75;rule;8,31;1,5502399999999992;
+eroded;0,0;tied to skills;3,75;rule_calibrated;6,759760000000001;0,0;4,0
+eroded;0,0;tied to skills;3,75;rule_harm_x0.5;8,31;1,5502399999999992;
+eroded;0,0;tied to skills;3,75;rule_harm_x2;6,759760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,0;best;6,899760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,0;case_by_case;8,8;1,9002399999999993;
+eroded;0,0;tied to skills;4,0;rule;8,8;1,9002399999999993;
+eroded;0,0;tied to skills;4,0;rule_calibrated;6,899760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,0;rule_harm_x0.5;8,8;1,9002399999999993;
+eroded;0,0;tied to skills;4,0;rule_harm_x2;6,899760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,25;best;7,039760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,25;case_by_case;9,29;2,2502399999999994;
+eroded;0,0;tied to skills;4,25;rule;9,29;2,2502399999999994;
+eroded;0,0;tied to skills;4,25;rule_calibrated;7,039760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,25;rule_harm_x0.5;9,29;2,2502399999999994;
+eroded;0,0;tied to skills;4,25;rule_harm_x2;7,039760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,5;best;7,179760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,5;case_by_case;9,78;2,600239999999999;
+eroded;0,0;tied to skills;4,5;rule;9,78;2,600239999999999;
+eroded;0,0;tied to skills;4,5;rule_calibrated;7,179760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,5;rule_harm_x0.5;9,78;2,600239999999999;
+eroded;0,0;tied to skills;4,5;rule_harm_x2;7,179760000000001;0,0;4,0
+eroded;0,0;tied to skills;4,75;best;7,3197600000000005;0,0;4,0
+eroded;0,0;tied to skills;4,75;case_by_case;10,27;2,950239999999999;
+eroded;0,0;tied to skills;4,75;rule;10,27;2,950239999999999;
+eroded;0,0;tied to skills;4,75;rule_calibrated;7,3197600000000005;0,0;4,0
+eroded;0,0;tied to skills;4,75;rule_harm_x0.5;10,27;2,950239999999999;
+eroded;0,0;tied to skills;4,75;rule_harm_x2;7,3197600000000005;0,0;4,0
+eroded;0,0;tied to skills;5,0;best;7,459760000000001;0,0;4,0
+eroded;0,0;tied to skills;5,0;case_by_case;10,76;3,300239999999999;
+eroded;0,0;tied to skills;5,0;rule;7,459760000000001;0,0;4,0
+eroded;0,0;tied to skills;5,0;rule_calibrated;7,459760000000001;0,0;4,0
+eroded;0,0;tied to skills;5,0;rule_harm_x0.5;10,76;3,300239999999999;
+eroded;0,0;tied to skills;5,0;rule_harm_x2;7,459760000000001;0,0;4,0
+intact;0,0;tied to skills;0,0;best;0,33;0,0;3,0
+intact;0,0;tied to skills;0,0;case_by_case;0,4;0,07;9,0
+intact;0,0;tied to skills;0,0;rule;0,89;0,56;1,0
+intact;0,0;tied to skills;0,0;rule_calibrated;0,89;0,56;1,0
+intact;0,0;tied to skills;0,0;rule_harm_x0.5;0,89;0,56;1,0
+intact;0,0;tied to skills;0,0;rule_harm_x2;0,89;0,56;1,0
+intact;0,0;tied to skills;0,25;best;0,435;0,0;3,0
+intact;0,0;tied to skills;0,25;case_by_case;0,715;0,28;9,0
+intact;0,0;tied to skills;0,25;rule;0,925;0,49;1,0
+intact;0,0;tied to skills;0,25;rule_calibrated;0,925;0,49;1,0
+intact;0,0;tied to skills;0,25;rule_harm_x0.5;0,925;0,49;1,0
+intact;0,0;tied to skills;0,25;rule_harm_x2;0,925;0,49;1,0
+intact;0,0;tied to skills;0,5;best;0,54;0,0;3,0
+intact;0,0;tied to skills;0,5;case_by_case;1,03;0,49;9,0
+intact;0,0;tied to skills;0,5;rule;0,96;0,42;1,0
+intact;0,0;tied to skills;0,5;rule_calibrated;0,96;0,42;1,0
+intact;0,0;tied to skills;0,5;rule_harm_x0.5;0,96;0,42;1,0
+intact;0,0;tied to skills;0,5;rule_harm_x2;0,96;0,42;1,0
+intact;0,0;tied to skills;0,75;best;0,6449999999999999;0,0;3,0
+intact;0,0;tied to skills;0,75;case_by_case;0,7266666666666667;0,08166666666666675;2,0
+intact;0,0;tied to skills;0,75;rule;0,995;0,3500000000000001;1,0
+intact;0,0;tied to skills;0,75;rule_calibrated;0,995;0,3500000000000001;1,0
+intact;0,0;tied to skills;0,75;rule_harm_x0.5;0,995;0,3500000000000001;1,0
+intact;0,0;tied to skills;0,75;rule_harm_x2;0,995;0,3500000000000001;1,0
+intact;0,0;tied to skills;1,0;best;0,75;0,0;3,0
+intact;0,0;tied to skills;1,0;case_by_case;0,7966666666666666;0,04666666666666667;2,0
+intact;0,0;tied to skills;1,0;rule;1,03;0,28;1,0
+intact;0,0;tied to skills;1,0;rule_calibrated;1,03;0,28;1,0
+intact;0,0;tied to skills;1,0;rule_harm_x0.5;1,03;0,28;1,0
+intact;0,0;tied to skills;1,0;rule_harm_x2;1,03;0,28;1,0
+intact;0,0;tied to skills;1,25;best;0,855;0,0;3,0
+intact;0,0;tied to skills;1,25;case_by_case;0,8666666666666667;0,011666666666666667;2,0
+intact;0,0;tied to skills;1,25;rule;1,065;0,21;1,0
+intact;0,0;tied to skills;1,25;rule_calibrated;1,065;0,21;1,0
+intact;0,0;tied to skills;1,25;rule_harm_x0.5;1,065;0,21;1,0
+intact;0,0;tied to skills;1,25;rule_harm_x2;1,065;0,21;1,0
+intact;0,0;tied to skills;1,5;best;0,9366666666666666;0,0;2,0
+intact;0,0;tied to skills;1,5;case_by_case;0,9366666666666666;0,0;2,0
+intact;0,0;tied to skills;1,5;rule;1,1;0,16333333333333333;1,0
+intact;0,0;tied to skills;1,5;rule_calibrated;1,1;0,16333333333333333;1,0
+intact;0,0;tied to skills;1,5;rule_harm_x0.5;1,1;0,16333333333333333;1,0
+intact;0,0;tied to skills;1,5;rule_harm_x2;1,1;0,16333333333333333;1,0
+intact;0,0;tied to skills;1,75;best;1,0066666666666666;0,0;2,0
+intact;0,0;tied to skills;1,75;case_by_case;1,0066666666666666;0,0;2,0
+intact;0,0;tied to skills;1,75;rule;1,135;0,12833333333333333;1,0
+intact;0,0;tied to skills;1,75;rule_calibrated;1,135;0,12833333333333333;1,0
+intact;0,0;tied to skills;1,75;rule_harm_x0.5;1,135;0,12833333333333333;1,0
+intact;0,0;tied to skills;1,75;rule_harm_x2;1,135;0,12833333333333333;1,0
+intact;0,0;tied to skills;2,0;best;1,0766666666666667;0,0;2,0
+intact;0,0;tied to skills;2,0;case_by_case;1,0766666666666667;0,0;2,0
+intact;0,0;tied to skills;2,0;rule;1,17;0,09333333333333334;1,0
+intact;0,0;tied to skills;2,0;rule_calibrated;1,17;0,09333333333333334;1,0
+intact;0,0;tied to skills;2,0;rule_harm_x0.5;1,17;0,09333333333333334;1,0
+intact;0,0;tied to skills;2,0;rule_harm_x2;1,17;0,09333333333333334;1,0
+intact;0,0;tied to skills;2,25;best;1,1466666666666667;0,0;2,0
+intact;0,0;tied to skills;2,25;case_by_case;1,1466666666666667;0,0;2,0
+intact;0,0;tied to skills;2,25;rule;1,205;0,058333333333333334;1,0
+intact;0,0;tied to skills;2,25;rule_calibrated;1,205;0,058333333333333334;1,0
+intact;0,0;tied to skills;2,25;rule_harm_x0.5;1,205;0,058333333333333334;1,0
+intact;0,0;tied to skills;2,25;rule_harm_x2;1,205;0,058333333333333334;1,0
+intact;0,0;tied to skills;2,5;best;1,2166666666666666;0,0;2,0
+intact;0,0;tied to skills;2,5;case_by_case;1,2166666666666666;0,0;2,0
+intact;0,0;tied to skills;2,5;rule;1,24;0,023333333333333334;1,0
+intact;0,0;tied to skills;2,5;rule_calibrated;1,24;0,023333333333333334;1,0
+intact;0,0;tied to skills;2,5;rule_harm_x0.5;1,24;0,023333333333333334;1,0
+intact;0,0;tied to skills;2,5;rule_harm_x2;1,24;0,023333333333333334;1,0
+intact;0,0;tied to skills;2,75;best;1,275;0,0;1,0
+intact;0,0;tied to skills;2,75;case_by_case;1,2866666666666666;0,011666666666666667;2,0
+intact;0,0;tied to skills;2,75;rule;1,275;0,0;1,0
+intact;0,0;tied to skills;2,75;rule_calibrated;1,275;0,0;1,0
+intact;0,0;tied to skills;2,75;rule_harm_x0.5;1,275;0,0;1,0
+intact;0,0;tied to skills;2,75;rule_harm_x2;1,275;0,0;1,0
+intact;0,0;tied to skills;3,0;best;1,31;0,0;1,0
+intact;0,0;tied to skills;3,0;case_by_case;1,3566666666666665;0,046666666666666516;2,0
+intact;0,0;tied to skills;3,0;rule;1,31;0,0;1,0
+intact;0,0;tied to skills;3,0;rule_calibrated;1,31;0,0;1,0
+intact;0,0;tied to skills;3,0;rule_harm_x0.5;1,31;0,0;1,0
+intact;0,0;tied to skills;3,0;rule_harm_x2;1,31;0,0;1,0
+intact;0,0;tied to skills;3,25;best;1,345;0,0;1,0
+intact;0,0;tied to skills;3,25;case_by_case;1,4266666666666667;0,08166666666666667;2,0
+intact;0,0;tied to skills;3,25;rule;1,345;0,0;1,0
+intact;0,0;tied to skills;3,25;rule_calibrated;1,345;0,0;1,0
+intact;0,0;tied to skills;3,25;rule_harm_x0.5;1,345;0,0;1,0
+intact;0,0;tied to skills;3,25;rule_harm_x2;1,345;0,0;1,0
+intact;0,0;tied to skills;3,5;best;1,38;0,0;1,0
+intact;0,0;tied to skills;3,5;case_by_case;1,4966666666666666;0,11666666666666667;2,0
+intact;0,0;tied to skills;3,5;rule;1,38;0,0;1,0
+intact;0,0;tied to skills;3,5;rule_calibrated;1,38;0,0;1,0
+intact;0,0;tied to skills;3,5;rule_harm_x0.5;1,38;0,0;1,0
+intact;0,0;tied to skills;3,5;rule_harm_x2;1,38;0,0;1,0
+intact;0,0;tied to skills;3,75;best;1,415;0,0;1,0
+intact;0,0;tied to skills;3,75;case_by_case;1,5666666666666667;0,15166666666666667;2,0
+intact;0,0;tied to skills;3,75;rule;1,415;0,0;1,0
+intact;0,0;tied to skills;3,75;rule_calibrated;1,415;0,0;1,0
+intact;0,0;tied to skills;3,75;rule_harm_x0.5;1,415;0,0;1,0
+intact;0,0;tied to skills;3,75;rule_harm_x2;1,415;0,0;1,0
+intact;0,0;tied to skills;4,0;best;1,45;0,0;1,0
+intact;0,0;tied to skills;4,0;case_by_case;1,6366666666666667;0,18666666666666668;2,0
+intact;0,0;tied to skills;4,0;rule;1,45;0,0;1,0
+intact;0,0;tied to skills;4,0;rule_calibrated;1,45;0,0;1,0
+intact;0,0;tied to skills;4,0;rule_harm_x0.5;1,45;0,0;1,0
+intact;0,0;tied to skills;4,0;rule_harm_x2;1,45;0,0;1,0
+intact;0,0;tied to skills;4,25;best;1,485;0,0;1,0
+intact;0,0;tied to skills;4,25;case_by_case;1,7066666666666668;0,22166666666666668;2,0
+intact;0,0;tied to skills;4,25;rule;1,485;0,0;1,0
+intact;0,0;tied to skills;4,25;rule_calibrated;1,485;0,0;1,0
+intact;0,0;tied to skills;4,25;rule_harm_x0.5;1,485;0,0;1,0
+intact;0,0;tied to skills;4,25;rule_harm_x2;1,485;0,0;1,0
+intact;0,0;tied to skills;4,5;best;1,52;0,0;1,0
+intact;0,0;tied to skills;4,5;case_by_case;1,7766666666666666;0,25666666666666665;2,0
+intact;0,0;tied to skills;4,5;rule;1,52;0,0;1,0
+intact;0,0;tied to skills;4,5;rule_calibrated;1,52;0,0;1,0
+intact;0,0;tied to skills;4,5;rule_harm_x0.5;1,52;0,0;1,0
+intact;0,0;tied to skills;4,5;rule_harm_x2;1,52;0,0;1,0
+intact;0,0;tied to skills;4,75;best;1,555;0,0;1,0
+intact;0,0;tied to skills;4,75;case_by_case;1,8466666666666667;0,2916666666666667;2,0
+intact;0,0;tied to skills;4,75;rule;1,555;0,0;1,0
+intact;0,0;tied to skills;4,75;rule_calibrated;1,555;0,0;1,0
+intact;0,0;tied to skills;4,75;rule_harm_x0.5;1,555;0,0;1,0
+intact;0,0;tied to skills;4,75;rule_harm_x2;1,555;0,0;1,0
+intact;0,0;tied to skills;5,0;best;1,59;0,0;1,0
+intact;0,0;tied to skills;5,0;case_by_case;1,9166666666666667;0,32666666666666666;2,0
+intact;0,0;tied to skills;5,0;rule;1,59;0,0;1,0
+intact;0,0;tied to skills;5,0;rule_calibrated;1,59;0,0;1,0
+intact;0,0;tied to skills;5,0;rule_harm_x0.5;1,59;0,0;1,0
+intact;0,0;tied to skills;5,0;rule_harm_x2;1,59;0,0;1,0
+eroded;0,05;tied to skills;0,0;best;1,7655608175675261;0,0;
+eroded;0,05;tied to skills;0,0;case_by_case;1,7655608175675261;0,0;
+eroded;0,05;tied to skills;0,0;rule;1,7655608175675261;0,0;
+eroded;0,05;tied to skills;0,0;rule_calibrated;1,7655608175675261;0,0;
+eroded;0,05;tied to skills;0,0;rule_harm_x0.5;1,7655608175675261;0,0;
+eroded;0,05;tied to skills;0,0;rule_harm_x2;1,7655608175675261;0,0;
+eroded;0,05;tied to skills;0,25;best;2,4515129371751043;0,0;
+eroded;0,05;tied to skills;0,25;case_by_case;2,4515129371751043;0,0;
+eroded;0,05;tied to skills;0,25;rule;2,4515129371751043;0,0;
+eroded;0,05;tied to skills;0,25;rule_calibrated;2,4515129371751043;0,0;
+eroded;0,05;tied to skills;0,25;rule_harm_x0.5;2,4515129371751043;0,0;
+eroded;0,05;tied to skills;0,25;rule_harm_x2;2,4515129371751043;0,0;
+eroded;0,05;tied to skills;0,5;best;3,137465056782683;0,0;
+eroded;0,05;tied to skills;0,5;case_by_case;3,137465056782683;0,0;
+eroded;0,05;tied to skills;0,5;rule;3,137465056782683;0,0;
+eroded;0,05;tied to skills;0,5;rule_calibrated;3,137465056782683;0,0;
+eroded;0,05;tied to skills;0,5;rule_harm_x0.5;3,137465056782683;0,0;
+eroded;0,05;tied to skills;0,5;rule_harm_x2;3,137465056782683;0,0;
+eroded;0,05;tied to skills;0,75;best;3,8234171763902607;0,0;
+eroded;0,05;tied to skills;0,75;case_by_case;3,8234171763902607;0,0;
+eroded;0,05;tied to skills;0,75;rule;3,8234171763902607;0,0;
+eroded;0,05;tied to skills;0,75;rule_calibrated;3,939455997508434;0,11603882111817317;12,0
+eroded;0,05;tied to skills;0,75;rule_harm_x0.5;3,8234171763902607;0,0;
+eroded;0,05;tied to skills;0,75;rule_harm_x2;3,8234171763902607;0,0;
+eroded;0,05;tied to skills;1,0;best;4,437660405451355;0,0;11,0
+eroded;0,05;tied to skills;1,0;case_by_case;4,509369295997839;0,07170889054648372;
+eroded;0,05;tied to skills;1,0;rule;4,509369295997839;0,07170889054648372;
+eroded;0,05;tied to skills;1,0;rule_calibrated;4,5271980094796875;0,08953760402833237;9,0
+eroded;0,05;tied to skills;1,0;rule_harm_x0.5;4,509369295997839;0,07170889054648372;
+eroded;0,05;tied to skills;1,0;rule_harm_x2;4,509369295997839;0,07170889054648372;
+eroded;0,05;tied to skills;1,25;best;4,911796148697882;0,0;10,0
+eroded;0,05;tied to skills;1,25;case_by_case;5,195321415605419;0,2835252669075368;
+eroded;0,05;tied to skills;1,25;rule;5,195321415605419;0,2835252669075368;
+eroded;0,05;tied to skills;1,25;rule_calibrated;5,0523625359375;0,14056638723961806;6,0
+eroded;0,05;tied to skills;1,25;rule_harm_x0.5;5,195321415605419;0,2835252669075368;
+eroded;0,05;tied to skills;1,25;rule_harm_x2;4,934897956132776;0,023101807434893998;11,0
+eroded;0,05;tied to skills;1,5;best;5,26946295859375;0,0;7,0
+eroded;0,05;tied to skills;1,5;case_by_case;5,881273535212997;0,6118105766192469;
+eroded;0,05;tied to skills;1,5;rule;5,881273535212997;0,6118105766192469;
+eroded;0,05;tied to skills;1,5;rule_calibrated;5,60830375;0,3388407914062506;4,0
+eroded;0,05;tied to skills;1,5;rule_harm_x0.5;5,881273535212997;0,6118105766192469;
+eroded;0,05;tied to skills;1,5;rule_harm_x2;5,271948106523438;0,002485147929688537;8,0
+eroded;0,05;tied to skills;1,75;best;5,5284964328125;0,0;6,0
+eroded;0,05;tied to skills;1,75;case_by_case;6,567225654820574;1,0387292220080744;
+eroded;0,05;tied to skills;1,75;rule;6,567225654820574;1,0387292220080744;
+eroded;0,05;tied to skills;1,75;rule_calibrated;5,759158125000001;0,2306616921875005;4,0
+eroded;0,05;tied to skills;1,75;rule_harm_x0.5;6,567225654820574;1,0387292220080744;
+eroded;0,05;tied to skills;1,75;rule_harm_x2;5,5284964328125;0,0;6,0
+eroded;0,05;tied to skills;2,0;best;5,766563381250001;0,0;6,0
+eroded;0,05;tied to skills;2,0;case_by_case;7,253177774428154;1,4866143931781528;
+eroded;0,05;tied to skills;2,0;rule;7,253177774428154;1,4866143931781528;
+eroded;0,05;tied to skills;2,0;rule_calibrated;5,910012500000001;0,1434491187500001;4,0
+eroded;0,05;tied to skills;2,0;rule_harm_x0.5;7,253177774428154;1,4866143931781528;
+eroded;0,05;tied to skills;2,0;rule_harm_x2;5,910012500000001;0,1434491187500001;4,0
+eroded;0,05;tied to skills;2,25;best;5,983922218750002;0,0;5,0
+eroded;0,05;tied to skills;2,25;case_by_case;7,939129894035731;1,9552076752857295;
+eroded;0,05;tied to skills;2,25;rule;7,679167195141445;1,6952449763914434;13,0
+eroded;0,05;tied to skills;2,25;rule_calibrated;6,060866875000001;0,07694465624999915;4,0
+eroded;0,05;tied to skills;2,25;rule_harm_x0.5;7,939129894035731;1,9552076752857295;
+eroded;0,05;tied to skills;2,25;rule_harm_x2;6,060866875000001;0,07694465624999915;4,0
+eroded;0,05;tied to skills;2,5;best;6,1773193125000025;0,0;5,0
+eroded;0,05;tied to skills;2,5;case_by_case;8,625082013643311;2,447762701143309;
+eroded;0,05;tied to skills;2,5;rule;7,421085709539874;1,2437663970398716;11,0
+eroded;0,05;tied to skills;2,5;rule_calibrated;6,211721250000001;0,0344019374999989;4,0
+eroded;0,05;tied to skills;2,5;rule_harm_x0.5;8,625082013643311;2,447762701143309;
+eroded;0,05;tied to skills;2,5;rule_harm_x2;6,211721250000001;0,0344019374999989;4,0
+eroded;0,05;tied to skills;2,75;best;6,362575625000002;0,0;4,0
+eroded;0,05;tied to skills;2,75;case_by_case;9,311034133250887;2,948458508250886;
+eroded;0,05;tied to skills;2,75;rule;7,553153581163136;1,1905779561631353;10,0
+eroded;0,05;tied to skills;2,75;rule_calibrated;6,362575625000002;0,0;4,0
+eroded;0,05;tied to skills;2,75;rule_harm_x0.5;9,311034133250887;2,948458508250886;
+eroded;0,05;tied to skills;2,75;rule_harm_x2;6,362575625000002;0,0;4,0
+eroded;0,05;tied to skills;3,0;best;6,513430000000001;0,0;4,0
+eroded;0,05;tied to skills;3,0;case_by_case;9,996986252858466;3,4835562528584645;
+eroded;0,05;tied to skills;3,0;rule;7,2772609704375;0,7638309704374988;8,0
+eroded;0,05;tied to skills;3,0;rule_calibrated;6,513430000000001;0,0;4,0
+eroded;0,05;tied to skills;3,0;rule_harm_x0.5;9,996986252858466;3,4835562528584645;
+eroded;0,05;tied to skills;3,0;rule_harm_x2;6,513430000000001;0,0;4,0
+eroded;0,05;tied to skills;3,25;best;6,664284375000002;0,0;4,0
+eroded;0,05;tied to skills;3,25;case_by_case;10,682938372466046;4,0186539974660445;
+eroded;0,05;tied to skills;3,25;rule;7,2642550296093775;0,5999706546093755;7,0
+eroded;0,05;tied to skills;3,25;rule_calibrated;6,664284375000002;0,0;4,0
+eroded;0,05;tied to skills;3,25;rule_harm_x0.5;10,682938372466046;4,0186539974660445;
+eroded;0,05;tied to skills;3,25;rule_harm_x2;6,664284375000002;0,0;4,0
+eroded;0,05;tied to skills;3,5;best;6,815138749999999;0,0;4,0
+eroded;0,05;tied to skills;3,5;case_by_case;11,368890492073625;4,553751742073625;
+eroded;0,05;tied to skills;3,5;rule;7,194965071875002;0,37982632187500226;6,0
+eroded;0,05;tied to skills;3,5;rule_calibrated;6,815138749999999;0,0;4,0
+eroded;0,05;tied to skills;3,5;rule_harm_x0.5;11,368890492073625;4,553751742073625;
+eroded;0,05;tied to skills;3,5;rule_harm_x2;6,815138749999999;0,0;4,0
+eroded;0,05;tied to skills;3,75;best;6,965993125;0,0;4,0
+eroded;0,05;tied to skills;3,75;case_by_case;12,054842611681204;5,088849486681204;
+eroded;0,05;tied to skills;3,75;rule;7,1443047812500025;0,17831165625000236;5,0
+eroded;0,05;tied to skills;3,75;rule_calibrated;6,965993125;0,0;4,0
+eroded;0,05;tied to skills;3,75;rule_harm_x0.5;12,054842611681204;5,088849486681204;
+eroded;0,05;tied to skills;3,75;rule_harm_x2;6,965993125;0,0;4,0
+eroded;0,05;tied to skills;4,0;best;7,1168474999999995;0,0;4,0
+eroded;0,05;tied to skills;4,0;case_by_case;12,74079473128878;5,6239472312887795;
+eroded;0,05;tied to skills;4,0;rule;7,1168474999999995;0,0;4,0
+eroded;0,05;tied to skills;4,0;rule_calibrated;7,1168474999999995;0,0;4,0
+eroded;0,05;tied to skills;4,0;rule_harm_x0.5;12,74079473128878;5,6239472312887795;
+eroded;0,05;tied to skills;4,0;rule_harm_x2;7,1168474999999995;0,0;4,0
+eroded;0,05;tied to skills;4,25;best;7,267701875;0,0;4,0
+eroded;0,05;tied to skills;4,25;case_by_case;13,42674685089636;6,15904497589636;
+eroded;0,05;tied to skills;4,25;rule;7,267701875;0,0;4,0
+eroded;0,05;tied to skills;4,25;rule_calibrated;7,267701875;0,0;4,0
+eroded;0,05;tied to skills;4,25;rule_harm_x0.5;12,638802392151566;5,371100517151565;13,0
+eroded;0,05;tied to skills;4,25;rule_harm_x2;7,267701875;0,0;4,0
+eroded;0,05;tied to skills;4,5;best;7,41855625;0,0;4,0
+eroded;0,05;tied to skills;4,5;case_by_case;14,11269897050394;6,69414272050394;
+eroded;0,05;tied to skills;4,5;rule;7,41855625;0,0;4,0
+eroded;0,05;tied to skills;4,5;rule_calibrated;7,41855625;0,0;4,0
+eroded;0,05;tied to skills;4,5;rule_harm_x0.5;13,258756791777834;5,8402005417778335;13,0
+eroded;0,05;tied to skills;4,5;rule_harm_x2;7,41855625;0,0;4,0
+eroded;0,05;tied to skills;4,75;best;7,569410625000001;0,0;4,0
+eroded;0,05;tied to skills;4,75;case_by_case;14,798651090111516;7,229240465111515;
+eroded;0,05;tied to skills;4,75;rule;7,569410625000001;0,0;4,0
+eroded;0,05;tied to skills;4,75;rule_calibrated;7,569410625000001;0,0;4,0
+eroded;0,05;tied to skills;4,75;rule_harm_x0.5;12,853046848956282;5,2836362239562815;12,0
+eroded;0,05;tied to skills;4,75;rule_harm_x2;7,569410625000001;0,0;4,0
+eroded;0,05;tied to skills;5,0;best;7,720265;0,0;4,0
+eroded;0,05;tied to skills;5,0;case_by_case;15,484603209719095;7,764338209719095;
+eroded;0,05;tied to skills;5,0;rule;7,720265;0,0;4,0
+eroded;0,05;tied to skills;5,0;rule_calibrated;7,720265;0,0;4,0
+eroded;0,05;tied to skills;5,0;rule_harm_x0.5;12,39346121635407;4,673196216354068;11,0
+eroded;0,05;tied to skills;5,0;rule_harm_x2;7,720265;0,0;4,0
+intact;0,05;tied to skills;0,0;best;0,3513499999999998;0,0;3,0
+intact;0,05;tied to skills;0,0;case_by_case;0,6837190047398441;0,3323690047398444;9,0
+intact;0,05;tied to skills;0,0;rule;0,89;0,5386500000000003;1,0
+intact;0,05;tied to skills;0,0;rule_calibrated;0,89;0,5386500000000003;1,0
+intact;0,05;tied to skills;0,0;rule_harm_x0.5;0,89;0,5386500000000003;1,0
+intact;0,05;tied to skills;0,0;rule_harm_x2;0,89;0,5386500000000003;1,0
+intact;0,05;tied to skills;0,25;best;0,46168749999999975;0,0;3,0
+intact;0,05;tied to skills;0,25;case_by_case;0,5969854687500006;0,1352979687500008;5,0
+intact;0,05;tied to skills;0,25;rule;0,925;0,46331250000000024;1,0
+intact;0,05;tied to skills;0,25;rule_calibrated;0,925;0,46331250000000024;1,0
+intact;0,05;tied to skills;0,25;rule_harm_x0.5;0,925;0,46331250000000024;1,0
+intact;0,05;tied to skills;0,25;rule_harm_x2;0,925;0,46331250000000024;1,0
+intact;0,05;tied to skills;0,5;best;0,5720249999999998;0,0;3,0
+intact;0,05;tied to skills;0,5;case_by_case;0,6671666666666667;0,09514166666666687;2,0
+intact;0,05;tied to skills;0,5;rule;0,96;0,38797500000000024;1,0
+intact;0,05;tied to skills;0,5;rule_calibrated;0,96;0,38797500000000024;1,0
+intact;0,05;tied to skills;0,5;rule_harm_x0.5;0,96;0,38797500000000024;1,0
+intact;0,05;tied to skills;0,5;rule_harm_x2;0,96;0,38797500000000024;1,0
+intact;0,05;tied to skills;0,75;best;0,6823624999999998;0,0;3,0
+intact;0,05;tied to skills;0,75;case_by_case;0,7389166666666667;0,05655416666666694;2,0
+intact;0,05;tied to skills;0,75;rule;0,995;0,3126375000000003;1,0
+intact;0,05;tied to skills;0,75;rule_calibrated;0,995;0,3126375000000003;1,0
+intact;0,05;tied to skills;0,75;rule_harm_x0.5;0,995;0,3126375000000003;1,0
+intact;0,05;tied to skills;0,75;rule_harm_x2;0,995;0,3126375000000003;1,0
+intact;0,05;tied to skills;1,0;best;0,7926999999999998;0,0;3,0
+intact;0,05;tied to skills;1,0;case_by_case;0,8106666666666666;0,01796666666666685;2,0
+intact;0,05;tied to skills;1,0;rule;1,03;0,23730000000000018;1,0
+intact;0,05;tied to skills;1,0;rule_calibrated;1,03;0,23730000000000018;1,0
+intact;0,05;tied to skills;1,0;rule_harm_x0.5;1,03;0,23730000000000018;1,0
+intact;0,05;tied to skills;1,0;rule_harm_x2;1,03;0,23730000000000018;1,0
+intact;0,05;tied to skills;1,25;best;0,8824166666666666;0,0;2,0
+intact;0,05;tied to skills;1,25;case_by_case;0,8824166666666666;0,0;2,0
+intact;0,05;tied to skills;1,25;rule;1,065;0,18258333333333332;1,0
+intact;0,05;tied to skills;1,25;rule_calibrated;1,065;0,18258333333333332;1,0
+intact;0,05;tied to skills;1,25;rule_harm_x0.5;1,065;0,18258333333333332;1,0
+intact;0,05;tied to skills;1,25;rule_harm_x2;1,065;0,18258333333333332;1,0
+intact;0,05;tied to skills;1,5;best;0,9541666666666667;0,0;2,0
+intact;0,05;tied to skills;1,5;case_by_case;0,9541666666666667;0,0;2,0
+intact;0,05;tied to skills;1,5;rule;1,1;0,14583333333333334;1,0
+intact;0,05;tied to skills;1,5;rule_calibrated;1,1;0,14583333333333334;1,0
+intact;0,05;tied to skills;1,5;rule_harm_x0.5;1,1;0,14583333333333334;1,0
+intact;0,05;tied to skills;1,5;rule_harm_x2;1,1;0,14583333333333334;1,0
+intact;0,05;tied to skills;1,75;best;1,0259166666666666;0,0;2,0
+intact;0,05;tied to skills;1,75;case_by_case;1,0259166666666666;0,0;2,0
+intact;0,05;tied to skills;1,75;rule;1,135;0,10908333333333334;1,0
+intact;0,05;tied to skills;1,75;rule_calibrated;1,135;0,10908333333333334;1,0
+intact;0,05;tied to skills;1,75;rule_harm_x0.5;1,135;0,10908333333333334;1,0
+intact;0,05;tied to skills;1,75;rule_harm_x2;1,135;0,10908333333333334;1,0
+intact;0,05;tied to skills;2,0;best;1,0976666666666666;0,0;2,0
+intact;0,05;tied to skills;2,0;case_by_case;1,0976666666666666;0,0;2,0
+intact;0,05;tied to skills;2,0;rule;1,17;0,07233333333333333;1,0
+intact;0,05;tied to skills;2,0;rule_calibrated;1,17;0,07233333333333333;1,0
+intact;0,05;tied to skills;2,0;rule_harm_x0.5;1,17;0,07233333333333333;1,0
+intact;0,05;tied to skills;2,0;rule_harm_x2;1,17;0,07233333333333333;1,0
+intact;0,05;tied to skills;2,25;best;1,1694166666666668;0,0;2,0
+intact;0,05;tied to skills;2,25;case_by_case;1,1694166666666668;0,0;2,0
+intact;0,05;tied to skills;2,25;rule;1,205;0,035583333333333335;1,0
+intact;0,05;tied to skills;2,25;rule_calibrated;1,205;0,035583333333333335;1,0
+intact;0,05;tied to skills;2,25;rule_harm_x0.5;1,205;0,035583333333333335;1,0
+intact;0,05;tied to skills;2,25;rule_harm_x2;1,205;0,035583333333333335;1,0
+intact;0,05;tied to skills;2,5;best;1,24;0,0;1,0
+intact;0,05;tied to skills;2,5;case_by_case;1,2411666666666668;0,0011666666666666668;2,0
+intact;0,05;tied to skills;2,5;rule;1,24;0,0;1,0
+intact;0,05;tied to skills;2,5;rule_calibrated;1,24;0,0;1,0
+intact;0,05;tied to skills;2,5;rule_harm_x0.5;1,24;0,0;1,0
+intact;0,05;tied to skills;2,5;rule_harm_x2;1,24;0,0;1,0
+intact;0,05;tied to skills;2,75;best;1,275;0,0;1,0
+intact;0,05;tied to skills;2,75;case_by_case;1,3129166666666667;0,03791666666666667;2,0
+intact;0,05;tied to skills;2,75;rule;1,275;0,0;1,0
+intact;0,05;tied to skills;2,75;rule_calibrated;1,275;0,0;1,0
+intact;0,05;tied to skills;2,75;rule_harm_x0.5;1,275;0,0;1,0
+intact;0,05;tied to skills;2,75;rule_harm_x2;1,275;0,0;1,0
+intact;0,05;tied to skills;3,0;best;1,31;0,0;1,0
+intact;0,05;tied to skills;3,0;case_by_case;1,3846666666666667;0,07466666666666667;2,0
+intact;0,05;tied to skills;3,0;rule;1,31;0,0;1,0
+intact;0,05;tied to skills;3,0;rule_calibrated;1,31;0,0;1,0
+intact;0,05;tied to skills;3,0;rule_harm_x0.5;1,31;0,0;1,0
+intact;0,05;tied to skills;3,0;rule_harm_x2;1,31;0,0;1,0
+intact;0,05;tied to skills;3,25;best;1,345;0,0;1,0
+intact;0,05;tied to skills;3,25;case_by_case;1,4564166666666667;0,11141666666666666;2,0
+intact;0,05;tied to skills;3,25;rule;1,345;0,0;1,0
+intact;0,05;tied to skills;3,25;rule_calibrated;1,345;0,0;1,0
+intact;0,05;tied to skills;3,25;rule_harm_x0.5;1,345;0,0;1,0
+intact;0,05;tied to skills;3,25;rule_harm_x2;1,345;0,0;1,0
+intact;0,05;tied to skills;3,5;best;1,38;0,0;1,0
+intact;0,05;tied to skills;3,5;case_by_case;1,5281666666666667;0,14816666666666667;2,0
+intact;0,05;tied to skills;3,5;rule;1,38;0,0;1,0
+intact;0,05;tied to skills;3,5;rule_calibrated;1,38;0,0;1,0
+intact;0,05;tied to skills;3,5;rule_harm_x0.5;1,38;0,0;1,0
+intact;0,05;tied to skills;3,5;rule_harm_x2;1,38;0,0;1,0
+intact;0,05;tied to skills;3,75;best;1,415;0,0;1,0
+intact;0,05;tied to skills;3,75;case_by_case;1,5999166666666667;0,18491666666666667;2,0
+intact;0,05;tied to skills;3,75;rule;1,415;0,0;1,0
+intact;0,05;tied to skills;3,75;rule_calibrated;1,415;0,0;1,0
+intact;0,05;tied to skills;3,75;rule_harm_x0.5;1,415;0,0;1,0
+intact;0,05;tied to skills;3,75;rule_harm_x2;1,415;0,0;1,0
+intact;0,05;tied to skills;4,0;best;1,45;0,0;1,0
+intact;0,05;tied to skills;4,0;case_by_case;1,6716666666666666;0,22166666666666668;2,0
+intact;0,05;tied to skills;4,0;rule;1,45;0,0;1,0
+intact;0,05;tied to skills;4,0;rule_calibrated;1,45;0,0;1,0
+intact;0,05;tied to skills;4,0;rule_harm_x0.5;1,45;0,0;1,0
+intact;0,05;tied to skills;4,0;rule_harm_x2;1,45;0,0;1,0
+intact;0,05;tied to skills;4,25;best;1,485;0,0;1,0
+intact;0,05;tied to skills;4,25;case_by_case;1,7434166666666666;0,2584166666666667;2,0
+intact;0,05;tied to skills;4,25;rule;1,485;0,0;1,0
+intact;0,05;tied to skills;4,25;rule_calibrated;1,485;0,0;1,0
+intact;0,05;tied to skills;4,25;rule_harm_x0.5;1,485;0,0;1,0
+intact;0,05;tied to skills;4,25;rule_harm_x2;1,485;0,0;1,0
+intact;0,05;tied to skills;4,5;best;1,52;0,0;1,0
+intact;0,05;tied to skills;4,5;case_by_case;1,8151666666666666;0,2951666666666667;2,0
+intact;0,05;tied to skills;4,5;rule;1,52;0,0;1,0
+intact;0,05;tied to skills;4,5;rule_calibrated;1,52;0,0;1,0
+intact;0,05;tied to skills;4,5;rule_harm_x0.5;1,52;0,0;1,0
+intact;0,05;tied to skills;4,5;rule_harm_x2;1,52;0,0;1,0
+intact;0,05;tied to skills;4,75;best;1,555;0,0;1,0
+intact;0,05;tied to skills;4,75;case_by_case;1,8869166666666666;0,3319166666666667;2,0
+intact;0,05;tied to skills;4,75;rule;1,555;0,0;1,0
+intact;0,05;tied to skills;4,75;rule_calibrated;1,555;0,0;1,0
+intact;0,05;tied to skills;4,75;rule_harm_x0.5;1,555;0,0;1,0
+intact;0,05;tied to skills;4,75;rule_harm_x2;1,555;0,0;1,0
+intact;0,05;tied to skills;5,0;best;1,59;0,0;1,0
+intact;0,05;tied to skills;5,0;case_by_case;1,9586666666666666;0,36866666666666664;2,0
+intact;0,05;tied to skills;5,0;rule;1,59;0,0;1,0
+intact;0,05;tied to skills;5,0;rule_calibrated;1,59;0,0;1,0
+intact;0,05;tied to skills;5,0;rule_harm_x0.5;1,59;0,0;1,0
+intact;0,05;tied to skills;5,0;rule_harm_x2;1,59;0,0;1,0
+eroded;0,0;independent;0,0;best;0,96;0,0;
+eroded;0,0;independent;0,0;case_by_case;0,96;0,0;
+eroded;0,0;independent;0,0;rule;0,96;0,0;
+eroded;0,0;independent;0,0;rule_calibrated;0,96;0,0;
+eroded;0,0;independent;0,0;rule_harm_x0.5;0,96;0,0;
+eroded;0,0;independent;0,0;rule_harm_x2;0,96;0,0;
+eroded;0,0;independent;0,25;best;1,45;0,0;
+eroded;0,0;independent;0,25;case_by_case;1,45;0,0;
+eroded;0,0;independent;0,25;rule;1,45;0,0;
+eroded;0,0;independent;0,25;rule_calibrated;1,45;0,0;
+eroded;0,0;independent;0,25;rule_harm_x0.5;1,45;0,0;
+eroded;0,0;independent;0,25;rule_harm_x2;1,45;0,0;
+eroded;0,0;independent;0,5;best;1,94;0,0;
+eroded;0,0;independent;0,5;case_by_case;1,94;0,0;
+eroded;0,0;independent;0,5;rule;1,94;0,0;
+eroded;0,0;independent;0,5;rule_calibrated;1,94;0,0;
+eroded;0,0;independent;0,5;rule_harm_x0.5;1,94;0,0;
+eroded;0,0;independent;0,5;rule_harm_x2;1,94;0,0;
+eroded;0,0;independent;0,75;best;2,43;0,0;
+eroded;0,0;independent;0,75;case_by_case;2,43;0,0;
+eroded;0,0;independent;0,75;rule;2,43;0,0;
+eroded;0,0;independent;0,75;rule_calibrated;2,43;0,0;
+eroded;0,0;independent;0,75;rule_harm_x0.5;2,43;0,0;
+eroded;0,0;independent;0,75;rule_harm_x2;2,43;0,0;
+eroded;0,0;independent;1,0;best;2,92;0,0;
+eroded;0,0;independent;1,0;case_by_case;2,92;0,0;
+eroded;0,0;independent;1,0;rule;2,92;0,0;
+eroded;0,0;independent;1,0;rule_calibrated;2,92;0,0;
+eroded;0,0;independent;1,0;rule_harm_x0.5;2,92;0,0;
+eroded;0,0;independent;1,0;rule_harm_x2;2,92;0,0;
+eroded;0,0;independent;1,25;best;3,41;0,0;
+eroded;0,0;independent;1,25;case_by_case;3,41;0,0;
+eroded;0,0;independent;1,25;rule;3,41;0,0;
+eroded;0,0;independent;1,25;rule_calibrated;3,41;0,0;
+eroded;0,0;independent;1,25;rule_harm_x0.5;3,41;0,0;
+eroded;0,0;independent;1,25;rule_harm_x2;3,41;0,0;
+eroded;0,0;independent;1,5;best;3,9;0,0;
+eroded;0,0;independent;1,5;case_by_case;3,9;0,0;
+eroded;0,0;independent;1,5;rule;3,9;0,0;
+eroded;0,0;independent;1,5;rule_calibrated;3,9;0,0;
+eroded;0,0;independent;1,5;rule_harm_x0.5;3,9;0,0;
+eroded;0,0;independent;1,5;rule_harm_x2;3,9;0,0;
+eroded;0,0;independent;1,75;best;4,39;0,0;
+eroded;0,0;independent;1,75;case_by_case;4,39;0,0;
+eroded;0,0;independent;1,75;rule;4,39;0,0;
+eroded;0,0;independent;1,75;rule_calibrated;4,39;0,0;
+eroded;0,0;independent;1,75;rule_harm_x0.5;4,39;0,0;
+eroded;0,0;independent;1,75;rule_harm_x2;4,39;0,0;
+eroded;0,0;independent;2,0;best;4,88;0,0;
+eroded;0,0;independent;2,0;case_by_case;4,88;0,0;
+eroded;0,0;independent;2,0;rule;4,88;0,0;
+eroded;0,0;independent;2,0;rule_calibrated;5,7797600000000005;0,8997600000000008;4,0
+eroded;0,0;independent;2,0;rule_harm_x0.5;4,88;0,0;
+eroded;0,0;independent;2,0;rule_harm_x2;4,88;0,0;
+eroded;0,0;independent;2,25;best;5,37;0,0;
+eroded;0,0;independent;2,25;case_by_case;5,37;0,0;
+eroded;0,0;independent;2,25;rule;5,37;0,0;
+eroded;0,0;independent;2,25;rule_calibrated;5,919760000000001;0,5497600000000008;4,0
+eroded;0,0;independent;2,25;rule_harm_x0.5;5,37;0,0;
+eroded;0,0;independent;2,25;rule_harm_x2;5,919760000000001;0,5497600000000008;4,0
+eroded;0,0;independent;2,5;best;5,849760000000001;0,0;6,0
+eroded;0,0;independent;2,5;case_by_case;5,86;0,010239999999999175;
+eroded;0,0;independent;2,5;rule;5,86;0,010239999999999175;
+eroded;0,0;independent;2,5;rule_calibrated;6,059760000000001;0,21;4,0
+eroded;0,0;independent;2,5;rule_harm_x0.5;5,86;0,010239999999999175;
+eroded;0,0;independent;2,5;rule_harm_x2;6,059760000000001;0,21;4,0
+eroded;0,0;independent;2,75;best;6,059760000000001;0,0;6,0
+eroded;0,0;independent;2,75;case_by_case;6,35;0,29023999999999917;
+eroded;0,0;independent;2,75;rule;6,35;0,29023999999999917;
+eroded;0,0;independent;2,75;rule_calibrated;6,19976;0,14;4,0
+eroded;0,0;independent;2,75;rule_harm_x0.5;6,35;0,29023999999999917;
+eroded;0,0;independent;2,75;rule_harm_x2;6,19976;0,14;4,0
+eroded;0,0;independent;3,0;best;6,269760000000001;0,0;5,0
+eroded;0,0;independent;3,0;case_by_case;6,839999999999999;0,570239999999998;
+eroded;0,0;independent;3,0;rule;6,839999999999999;0,570239999999998;
+eroded;0,0;independent;3,0;rule_calibrated;6,339760000000001;0,07;4,0
+eroded;0,0;independent;3,0;rule_harm_x0.5;6,839999999999999;0,570239999999998;
+eroded;0,0;independent;3,0;rule_harm_x2;6,339760000000001;0,07;4,0
+eroded;0,0;independent;3,25;best;6,4447600000000005;0,0;5,0
+eroded;0,0;independent;3,25;case_by_case;7,33;0,8852399999999991;
+eroded;0,0;independent;3,25;rule;7,33;0,8852399999999991;
+eroded;0,0;independent;3,25;rule_calibrated;6,479760000000001;0,035;4,0
+eroded;0,0;independent;3,25;rule_harm_x0.5;7,33;0,8852399999999991;
+eroded;0,0;independent;3,25;rule_harm_x2;6,479760000000001;0,035;4,0
+eroded;0,0;independent;3,5;best;6,619760000000001;0,0;4,0
+eroded;0,0;independent;3,5;case_by_case;7,82;1,200239999999999;
+eroded;0,0;independent;3,5;rule;7,82;1,200239999999999;
+eroded;0,0;independent;3,5;rule_calibrated;6,619760000000001;0,0;4,0
+eroded;0,0;independent;3,5;rule_harm_x0.5;7,82;1,200239999999999;
+eroded;0,0;independent;3,5;rule_harm_x2;6,619760000000001;0,0;4,0
+eroded;0,0;independent;3,75;best;6,759760000000001;0,0;4,0
+eroded;0,0;independent;3,75;case_by_case;8,31;1,5502399999999992;
+eroded;0,0;independent;3,75;rule;8,31;1,5502399999999992;
+eroded;0,0;independent;3,75;rule_calibrated;6,759760000000001;0,0;4,0
+eroded;0,0;independent;3,75;rule_harm_x0.5;8,31;1,5502399999999992;
+eroded;0,0;independent;3,75;rule_harm_x2;6,759760000000001;0,0;4,0
+eroded;0,0;independent;4,0;best;6,899760000000001;0,0;4,0
+eroded;0,0;independent;4,0;case_by_case;8,8;1,9002399999999993;
+eroded;0,0;independent;4,0;rule;8,8;1,9002399999999993;
+eroded;0,0;independent;4,0;rule_calibrated;6,899760000000001;0,0;4,0
+eroded;0,0;independent;4,0;rule_harm_x0.5;8,8;1,9002399999999993;
+eroded;0,0;independent;4,0;rule_harm_x2;6,899760000000001;0,0;4,0
+eroded;0,0;independent;4,25;best;7,039760000000001;0,0;4,0
+eroded;0,0;independent;4,25;case_by_case;9,29;2,2502399999999994;
+eroded;0,0;independent;4,25;rule;7,039760000000001;0,0;4,0
+eroded;0,0;independent;4,25;rule_calibrated;7,039760000000001;0,0;4,0
+eroded;0,0;independent;4,25;rule_harm_x0.5;9,29;2,2502399999999994;
+eroded;0,0;independent;4,25;rule_harm_x2;7,039760000000001;0,0;4,0
+eroded;0,0;independent;4,5;best;7,179760000000001;0,0;4,0
+eroded;0,0;independent;4,5;case_by_case;9,78;2,600239999999999;
+eroded;0,0;independent;4,5;rule;7,179760000000001;0,0;4,0
+eroded;0,0;independent;4,5;rule_calibrated;7,179760000000001;0,0;4,0
+eroded;0,0;independent;4,5;rule_harm_x0.5;9,78;2,600239999999999;
+eroded;0,0;independent;4,5;rule_harm_x2;7,179760000000001;0,0;4,0
+eroded;0,0;independent;4,75;best;7,3197600000000005;0,0;4,0
+eroded;0,0;independent;4,75;case_by_case;10,27;2,950239999999999;
+eroded;0,0;independent;4,75;rule;7,3197600000000005;0,0;4,0
+eroded;0,0;independent;4,75;rule_calibrated;7,3197600000000005;0,0;4,0
+eroded;0,0;independent;4,75;rule_harm_x0.5;10,27;2,950239999999999;
+eroded;0,0;independent;4,75;rule_harm_x2;7,3197600000000005;0,0;4,0
+eroded;0,0;independent;5,0;best;7,459760000000001;0,0;4,0
+eroded;0,0;independent;5,0;case_by_case;10,76;3,300239999999999;
+eroded;0,0;independent;5,0;rule;7,459760000000001;0,0;4,0
+eroded;0,0;independent;5,0;rule_calibrated;7,459760000000001;0,0;4,0
+eroded;0,0;independent;5,0;rule_harm_x0.5;10,76;3,300239999999999;
+eroded;0,0;independent;5,0;rule_harm_x2;7,459760000000001;0,0;4,0
+intact;0,0;independent;0,0;best;0,33;0,0;3,0
+intact;0,0;independent;0,0;case_by_case;0,54;0,21;
+intact;0,0;independent;0,0;rule;0,89;0,56;1,0
+intact;0,0;independent;0,0;rule_calibrated;0,89;0,56;1,0
+intact;0,0;independent;0,0;rule_harm_x0.5;0,89;0,56;1,0
+intact;0,0;independent;0,0;rule_harm_x2;0,89;0,56;1,0
+intact;0,0;independent;0,25;best;0,435;0,0;3,0
+intact;0,0;independent;0,25;case_by_case;0,715;0,28;9,0
+intact;0,0;independent;0,25;rule;0,925;0,49;1,0
+intact;0,0;independent;0,25;rule_calibrated;0,925;0,49;1,0
+intact;0,0;independent;0,25;rule_harm_x0.5;0,925;0,49;1,0
+intact;0,0;independent;0,25;rule_harm_x2;0,925;0,49;1,0
+intact;0,0;independent;0,5;best;0,54;0,0;3,0
+intact;0,0;independent;0,5;case_by_case;1,03;0,49;9,0
+intact;0,0;independent;0,5;rule;0,96;0,42;1,0
+intact;0,0;independent;0,5;rule_calibrated;0,96;0,42;1,0
+intact;0,0;independent;0,5;rule_harm_x0.5;0,96;0,42;1,0
+intact;0,0;independent;0,5;rule_harm_x2;0,96;0,42;1,0
+intact;0,0;independent;0,75;best;0,6449999999999999;0,0;3,0
+intact;0,0;independent;0,75;case_by_case;1,3449999999999998;0,7;9,0
+intact;0,0;independent;0,75;rule;0,995;0,3500000000000001;1,0
+intact;0,0;independent;0,75;rule_calibrated;0,995;0,3500000000000001;1,0
+intact;0,0;independent;0,75;rule_harm_x0.5;0,995;0,3500000000000001;1,0
+intact;0,0;independent;0,75;rule_harm_x2;0,995;0,3500000000000001;1,0
+intact;0,0;independent;1,0;best;0,75;0,0;3,0
+intact;0,0;independent;1,0;case_by_case;1,66;0,91;9,0
+intact;0,0;independent;1,0;rule;1,03;0,28;1,0
+intact;0,0;independent;1,0;rule_calibrated;1,03;0,28;1,0
+intact;0,0;independent;1,0;rule_harm_x0.5;1,03;0,28;1,0
+intact;0,0;independent;1,0;rule_harm_x2;1,03;0,28;1,0
+intact;0,0;independent;1,25;best;0,855;0,0;3,0
+intact;0,0;independent;1,25;case_by_case;1,975;1,12;9,0
+intact;0,0;independent;1,25;rule;1,065;0,21;1,0
+intact;0,0;independent;1,25;rule_calibrated;1,065;0,21;1,0
+intact;0,0;independent;1,25;rule_harm_x0.5;1,065;0,21;1,0
+intact;0,0;independent;1,25;rule_harm_x2;1,065;0,21;1,0
+intact;0,0;independent;1,5;best;0,9366666666666666;0,0;2,0
+intact;0,0;independent;1,5;case_by_case;2,2899999999999996;1,353333333333333;9,0
+intact;0,0;independent;1,5;rule;1,1;0,16333333333333333;1,0
+intact;0,0;independent;1,5;rule_calibrated;1,1;0,16333333333333333;1,0
+intact;0,0;independent;1,5;rule_harm_x0.5;1,1;0,16333333333333333;1,0
+intact;0,0;independent;1,5;rule_harm_x2;1,1;0,16333333333333333;1,0
+intact;0,0;independent;1,75;best;1,0066666666666666;0,0;2,0
+intact;0,0;independent;1,75;case_by_case;2,605;1,5983333333333334;9,0
+intact;0,0;independent;1,75;rule;1,135;0,12833333333333333;1,0
+intact;0,0;independent;1,75;rule_calibrated;1,135;0,12833333333333333;1,0
+intact;0,0;independent;1,75;rule_harm_x0.5;1,135;0,12833333333333333;1,0
+intact;0,0;independent;1,75;rule_harm_x2;1,135;0,12833333333333333;1,0
+intact;0,0;independent;2,0;best;1,0766666666666667;0,0;2,0
+intact;0,0;independent;2,0;case_by_case;2,92;1,8433333333333333;9,0
+intact;0,0;independent;2,0;rule;1,17;0,09333333333333334;1,0
+intact;0,0;independent;2,0;rule_calibrated;1,17;0,09333333333333334;1,0
+intact;0,0;independent;2,0;rule_harm_x0.5;1,17;0,09333333333333334;1,0
+intact;0,0;independent;2,0;rule_harm_x2;1,17;0,09333333333333334;1,0
+intact;0,0;independent;2,25;best;1,1466666666666667;0,0;2,0
+intact;0,0;independent;2,25;case_by_case;1,1466666666666667;0,0;2,0
+intact;0,0;independent;2,25;rule;1,205;0,058333333333333334;1,0
+intact;0,0;independent;2,25;rule_calibrated;1,205;0,058333333333333334;1,0
+intact;0,0;independent;2,25;rule_harm_x0.5;1,205;0,058333333333333334;1,0
+intact;0,0;independent;2,25;rule_harm_x2;1,205;0,058333333333333334;1,0
+intact;0,0;independent;2,5;best;1,2166666666666666;0,0;2,0
+intact;0,0;independent;2,5;case_by_case;1,2166666666666666;0,0;2,0
+intact;0,0;independent;2,5;rule;1,24;0,023333333333333334;1,0
+intact;0,0;independent;2,5;rule_calibrated;1,24;0,023333333333333334;1,0
+intact;0,0;independent;2,5;rule_harm_x0.5;1,24;0,023333333333333334;1,0
+intact;0,0;independent;2,5;rule_harm_x2;1,24;0,023333333333333334;1,0
+intact;0,0;independent;2,75;best;1,275;0,0;1,0
+intact;0,0;independent;2,75;case_by_case;1,2866666666666666;0,011666666666666667;2,0
+intact;0,0;independent;2,75;rule;1,275;0,0;1,0
+intact;0,0;independent;2,75;rule_calibrated;1,275;0,0;1,0
+intact;0,0;independent;2,75;rule_harm_x0.5;1,275;0,0;1,0
+intact;0,0;independent;2,75;rule_harm_x2;1,275;0,0;1,0
+intact;0,0;independent;3,0;best;1,31;0,0;1,0
+intact;0,0;independent;3,0;case_by_case;1,3566666666666665;0,046666666666666516;2,0
+intact;0,0;independent;3,0;rule;1,31;0,0;1,0
+intact;0,0;independent;3,0;rule_calibrated;1,31;0,0;1,0
+intact;0,0;independent;3,0;rule_harm_x0.5;1,31;0,0;1,0
+intact;0,0;independent;3,0;rule_harm_x2;1,31;0,0;1,0
+intact;0,0;independent;3,25;best;1,345;0,0;1,0
+intact;0,0;independent;3,25;case_by_case;1,4266666666666667;0,08166666666666667;2,0
+intact;0,0;independent;3,25;rule;1,345;0,0;1,0
+intact;0,0;independent;3,25;rule_calibrated;1,345;0,0;1,0
+intact;0,0;independent;3,25;rule_harm_x0.5;1,345;0,0;1,0
+intact;0,0;independent;3,25;rule_harm_x2;1,345;0,0;1,0
+intact;0,0;independent;3,5;best;1,38;0,0;1,0
+intact;0,0;independent;3,5;case_by_case;1,4966666666666666;0,11666666666666667;2,0
+intact;0,0;independent;3,5;rule;1,38;0,0;1,0
+intact;0,0;independent;3,5;rule_calibrated;1,38;0,0;1,0
+intact;0,0;independent;3,5;rule_harm_x0.5;1,38;0,0;1,0
+intact;0,0;independent;3,5;rule_harm_x2;1,38;0,0;1,0
+intact;0,0;independent;3,75;best;1,415;0,0;1,0
+intact;0,0;independent;3,75;case_by_case;1,5666666666666667;0,15166666666666667;2,0
+intact;0,0;independent;3,75;rule;1,415;0,0;1,0
+intact;0,0;independent;3,75;rule_calibrated;1,415;0,0;1,0
+intact;0,0;independent;3,75;rule_harm_x0.5;1,415;0,0;1,0
+intact;0,0;independent;3,75;rule_harm_x2;1,415;0,0;1,0
+intact;0,0;independent;4,0;best;1,45;0,0;1,0
+intact;0,0;independent;4,0;case_by_case;1,6366666666666667;0,18666666666666668;2,0
+intact;0,0;independent;4,0;rule;1,45;0,0;1,0
+intact;0,0;independent;4,0;rule_calibrated;1,45;0,0;1,0
+intact;0,0;independent;4,0;rule_harm_x0.5;1,45;0,0;1,0
+intact;0,0;independent;4,0;rule_harm_x2;1,45;0,0;1,0
+intact;0,0;independent;4,25;best;1,485;0,0;1,0
+intact;0,0;independent;4,25;case_by_case;1,7066666666666668;0,22166666666666668;2,0
+intact;0,0;independent;4,25;rule;1,485;0,0;1,0
+intact;0,0;independent;4,25;rule_calibrated;1,485;0,0;1,0
+intact;0,0;independent;4,25;rule_harm_x0.5;1,485;0,0;1,0
+intact;0,0;independent;4,25;rule_harm_x2;1,485;0,0;1,0
+intact;0,0;independent;4,5;best;1,52;0,0;1,0
+intact;0,0;independent;4,5;case_by_case;1,7766666666666666;0,25666666666666665;2,0
+intact;0,0;independent;4,5;rule;1,52;0,0;1,0
+intact;0,0;independent;4,5;rule_calibrated;1,52;0,0;1,0
+intact;0,0;independent;4,5;rule_harm_x0.5;1,52;0,0;1,0
+intact;0,0;independent;4,5;rule_harm_x2;1,52;0,0;1,0
+intact;0,0;independent;4,75;best;1,555;0,0;1,0
+intact;0,0;independent;4,75;case_by_case;1,8466666666666667;0,2916666666666667;2,0
+intact;0,0;independent;4,75;rule;1,555;0,0;1,0
+intact;0,0;independent;4,75;rule_calibrated;1,555;0,0;1,0
+intact;0,0;independent;4,75;rule_harm_x0.5;1,555;0,0;1,0
+intact;0,0;independent;4,75;rule_harm_x2;1,555;0,0;1,0
+intact;0,0;independent;5,0;best;1,59;0,0;1,0
+intact;0,0;independent;5,0;case_by_case;1,9166666666666667;0,32666666666666666;2,0
+intact;0,0;independent;5,0;rule;1,59;0,0;1,0
+intact;0,0;independent;5,0;rule_calibrated;1,59;0,0;1,0
+intact;0,0;independent;5,0;rule_harm_x0.5;1,59;0,0;1,0
+intact;0,0;independent;5,0;rule_harm_x2;1,59;0,0;1,0

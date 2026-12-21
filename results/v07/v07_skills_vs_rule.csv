@@ -1,0 +1,7 @@
+error_growth;harm_per_error;eroded_case_days;eroded_rule_days;eroded_calibrated_days;eroded_best_days;intact_case_days;intact_rule_days;intact_calibrated_days;intact_best_days;skill_gap_closed_by_rule;skill_gap_closed_by_calibrated_rule;skill_gap_closed_by_best_decision
+0,0;1;2,92;2,92;2,92;2,92;0,8;1,03;1,03;0,75;0,0;0,0;0,0
+0,0;3;6,84;6,84;6,34;6,27;1,36;1,31;1,31;1,31;0,0;0,09;0,1
+0,0;5;10,76;7,46;7,46;7,46;1,92;1,59;1,59;1,59;0,37;0,37;0,37
+0,05;1;4,51;4,51;4,53;4,44;0,81;1,03;1,03;0,79;0,0;-0,0;0,02
+0,05;3;10,0;7,28;6,51;6,51;1,38;1,31;1,31;1,31;0,32;0,4;0,4
+0,05;5;15,48;7,72;7,72;7,72;1,96;1,59;1,59;1,59;0,57;0,57;0,57
