@@ -1,0 +1,361 @@
+day;ai_phase;dairy_operability;milk_produced_kg;milk_collected_kg;milk_stored_kg;milk_discarded_kg;discarded_value_eur;discarded_cumulative_kg;variant
+0;silent;0,86;1500;1290,0;210,0;0,0;0,0;0,0;Main scenario
+1;silent;0,86;1500;1290,0;420,0;0,0;0,0;0,0;Main scenario
+2;silent;0,86;1500;1290,0;630,0;0,0;0,0;0,0;Main scenario
+3;silent;0,86;1500;1290,0;840,0;0,0;0,0;0,0;Main scenario
+4;detected;0,37;1500;555,0;1785,0;0,0;0,0;0,0;Main scenario
+5;detected;0,44;1500;660,0;2625,0;0,0;0,0;0,0;Main scenario
+6;detected;0,51;1500;765,0;3000,0;360,0;180,0;360,0;Main scenario
+7;detected;0,51;1500;765,0;3000,0;735,0;367,5;1095,0;Main scenario
+8;detected;0,51;1500;765,0;3000,0;735,0;367,5;1830,0;Main scenario
+9;detected;0,51;1500;765,0;3000,0;735,0;367,5;2565,0;Main scenario
+10;detected;0,51;1500;765,0;3000,0;735,0;367,5;3300,0;Main scenario
+11;detected;0,58;1500;870,0;3000,0;630,0;315,0;3930,0;Main scenario
+12;detected;0,58;1500;870,0;3000,0;630,0;315,0;4560,0;Main scenario
+13;detected;0,58;1500;870,0;3000,0;630,0;315,0;5190,0;Main scenario
+14;fixed;0,706;1500;1270,8;3000,0;229,2;114,6;5419,2;Main scenario
+15;fixed;0,794;1500;1429,6;3000,0;70,4;35,22;5489,599999999999;Main scenario
+16;fixed;0,856;1500;1540,7;2959,3;0,0;0,0;5489,599999999999;Main scenario
+17;fixed;0,899;1500;1618,5;2840,8;0,0;0,0;5489,599999999999;Main scenario
+18;fixed;0,929;1500;1672,9;2667,9;0,0;0,0;5489,599999999999;Main scenario
+19;fixed;0,951;1500;1711,1;2456,8;0,0;0,0;5489,599999999999;Main scenario
+20;fixed;0,965;1500;1737,7;2219,1;0,0;0,0;5489,599999999999;Main scenario
+21;fixed;0,976;1500;1756,4;1962,7;0,0;0,0;5489,599999999999;Main scenario
+22;fixed;0,983;1500;1769,5;1693,2;0,0;0,0;5489,599999999999;Main scenario
+23;fixed;0,988;1500;1778,6;1414,5;0,0;0,0;5489,599999999999;Main scenario
+24;fixed;0,992;1500;1785,1;1129,5;0,0;0,0;5489,599999999999;Main scenario
+25;fixed;0,994;1500;1789,5;839,9;0,0;0,0;5489,599999999999;Main scenario
+26;fixed;0,996;1500;1792,7;547,3;0,0;0,0;5489,599999999999;Main scenario
+27;fixed;0,997;1500;1794,9;252,4;0,0;0,0;5489,599999999999;Main scenario
+28;fixed;0,998;1500;1752,4;0,0;0,0;0,0;5489,599999999999;Main scenario
+29;fixed;0,999;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+30;fixed;0,999;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+31;fixed;0,999;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+32;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+33;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+34;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+35;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+36;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+37;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+38;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+39;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+40;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+41;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+42;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+43;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+44;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+45;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+46;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+47;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+48;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+49;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+50;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+51;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+52;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+53;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+54;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+55;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+56;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+57;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+58;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+59;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+60;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+61;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+62;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+63;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+64;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+65;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+66;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+67;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+68;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+69;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+70;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+71;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+72;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+73;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+74;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+75;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+76;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+77;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+78;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+79;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+80;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+81;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+82;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+83;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+84;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+85;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+86;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+87;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+88;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+89;fixed;1,0;1500;1500,0;0,0;0,0;0,0;5489,599999999999;Main scenario
+0;silent;0,86;1500;1290,0;210,0;0,0;0,0;0,0;Diverse providers
+1;silent;0,86;1500;1290,0;420,0;0,0;0,0;0,0;Diverse providers
+2;silent;0,86;1500;1290,0;630,0;0,0;0,0;0,0;Diverse providers
+3;silent;0,86;1500;1290,0;840,0;0,0;0,0;0,0;Diverse providers
+4;detected;0,37;1500;555,0;1785,0;0,0;0,0;0,0;Diverse providers
+5;detected;0,44;1500;660,0;2625,0;0,0;0,0;0,0;Diverse providers
+6;detected;0,51;1500;765,0;3000,0;360,0;180,0;360,0;Diverse providers
+7;detected;0,93;1500;1395,0;3000,0;105,0;52,5;465,0;Diverse providers
+8;detected;0,93;1500;1395,0;3000,0;105,0;52,5;570,0;Diverse providers
+9;detected;0,93;1500;1395,0;3000,0;105,0;52,5;675,0;Diverse providers
+10;detected;0,93;1500;1395,0;3000,0;105,0;52,5;780,0;Diverse providers
+11;detected;0,93;1500;1395,0;3000,0;105,0;52,5;885,0;Diverse providers
+12;detected;0,93;1500;1395,0;3000,0;105,0;52,5;990,0;Diverse providers
+13;detected;0,93;1500;1395,0;3000,0;105,0;52,5;1095,0;Diverse providers
+14;fixed;0,951;1500;1711,8;2788,2;0,0;0,0;1095,0;Diverse providers
+15;fixed;0,966;1500;1738,3;2549,9;0,0;0,0;1095,0;Diverse providers
+16;fixed;0,976;1500;1756,8;2293,2;0,0;0,0;1095,0;Diverse providers
+17;fixed;0,983;1500;1769,7;2023,4;0,0;0,0;1095,0;Diverse providers
+18;fixed;0,988;1500;1778,8;1744,6;0,0;0,0;1095,0;Diverse providers
+19;fixed;0,992;1500;1785,2;1459,4;0,0;0,0;1095,0;Diverse providers
+20;fixed;0,994;1500;1789,6;1169,8;0,0;0,0;1095,0;Diverse providers
+21;fixed;0,996;1500;1792,7;877,1;0,0;0,0;1095,0;Diverse providers
+22;fixed;0,997;1500;1794,9;582,1;0,0;0,0;1095,0;Diverse providers
+23;fixed;0,998;1500;1796,4;285,7;0,0;0,0;1095,0;Diverse providers
+24;fixed;0,999;1500;1785,7;0,0;0,0;0,0;1095,0;Diverse providers
+25;fixed;0,999;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+26;fixed;0,999;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+27;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+28;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+29;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+30;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+31;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+32;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+33;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+34;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+35;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+36;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+37;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+38;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+39;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+40;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+41;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+42;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+43;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+44;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+45;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+46;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+47;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+48;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+49;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+50;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+51;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+52;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+53;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+54;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+55;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+56;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+57;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+58;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+59;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+60;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+61;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+62;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+63;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+64;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+65;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+66;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+67;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+68;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+69;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+70;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+71;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+72;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+73;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+74;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+75;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+76;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+77;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+78;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+79;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+80;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+81;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+82;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+83;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+84;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+85;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+86;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+87;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+88;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+89;fixed;1,0;1500;1500,0;0,0;0,0;0,0;1095,0;Diverse providers
+0;silent;0,86;1500;1290,0;210,0;0,0;0,0;0,0;Practiced fallbacks
+1;detected;0,487;1500;730,0;980,0;0,0;0,0;0,0;Practiced fallbacks
+2;detected;0,673;1500;1010,0;1470,0;0,0;0,0;0,0;Practiced fallbacks
+3;detected;0,86;1500;1290,0;1680,0;0,0;0,0;0,0;Practiced fallbacks
+4;detected;0,86;1500;1290,0;1890,0;0,0;0,0;0,0;Practiced fallbacks
+5;detected;0,86;1500;1290,0;2100,0;0,0;0,0;0,0;Practiced fallbacks
+6;detected;0,86;1500;1290,0;2310,0;0,0;0,0;0,0;Practiced fallbacks
+7;detected;0,86;1500;1290,0;2520,0;0,0;0,0;0,0;Practiced fallbacks
+8;detected;0,93;1500;1395,0;2625,0;0,0;0,0;0,0;Practiced fallbacks
+9;detected;0,93;1500;1395,0;2730,0;0,0;0,0;0,0;Practiced fallbacks
+10;detected;0,93;1500;1395,0;2835,0;0,0;0,0;0,0;Practiced fallbacks
+11;detected;0,93;1500;1395,0;2940,0;0,0;0,0;0,0;Practiced fallbacks
+12;detected;0,93;1500;1395,0;3000,0;45,0;22,5;45,0;Practiced fallbacks
+13;detected;0,93;1500;1395,0;3000,0;105,0;52,5;150,0;Practiced fallbacks
+14;fixed;0,951;1500;1711,8;2788,2;0,0;0,0;150,0;Practiced fallbacks
+15;fixed;0,966;1500;1738,3;2549,9;0,0;0,0;150,0;Practiced fallbacks
+16;fixed;0,976;1500;1756,8;2293,2;0,0;0,0;150,0;Practiced fallbacks
+17;fixed;0,983;1500;1769,7;2023,4;0,0;0,0;150,0;Practiced fallbacks
+18;fixed;0,988;1500;1778,8;1744,6;0,0;0,0;150,0;Practiced fallbacks
+19;fixed;0,992;1500;1785,2;1459,4;0,0;0,0;150,0;Practiced fallbacks
+20;fixed;0,994;1500;1789,6;1169,8;0,0;0,0;150,0;Practiced fallbacks
+21;fixed;0,996;1500;1792,7;877,1;0,0;0,0;150,0;Practiced fallbacks
+22;fixed;0,997;1500;1794,9;582,1;0,0;0,0;150,0;Practiced fallbacks
+23;fixed;0,998;1500;1796,4;285,7;0,0;0,0;150,0;Practiced fallbacks
+24;fixed;0,999;1500;1785,7;0,0;0,0;0,0;150,0;Practiced fallbacks
+25;fixed;0,999;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+26;fixed;0,999;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+27;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+28;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+29;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+30;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+31;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+32;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+33;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+34;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+35;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+36;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+37;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+38;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+39;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+40;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+41;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+42;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+43;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+44;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+45;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+46;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+47;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+48;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+49;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+50;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+51;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+52;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+53;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+54;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+55;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+56;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+57;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+58;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+59;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+60;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+61;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+62;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+63;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+64;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+65;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+66;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+67;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+68;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+69;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+70;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+71;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+72;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+73;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+74;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+75;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+76;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+77;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+78;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+79;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+80;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+81;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+82;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+83;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+84;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+85;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+86;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+87;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+88;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+89;fixed;1,0;1500;1500,0;0,0;0,0;0,0;150,0;Practiced fallbacks
+0;silent;0,86;1500;1290,0;210,0;0,0;0,0;0,0;Reference
+1;detected;0,487;1500;730,0;980,0;0,0;0,0;0,0;Reference
+2;detected;0,673;1500;1010,0;1470,0;0,0;0,0;0,0;Reference
+3;detected;0,86;1500;1290,0;1680,0;0,0;0,0;0,0;Reference
+4;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+5;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+6;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+7;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+8;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+9;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+10;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+11;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+12;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+13;detected;1,0;1500;1500,0;1680,0;0,0;0,0;0,0;Reference
+14;fixed;1,0;1500;1800,0;1380,0;0,0;0,0;0,0;Reference
+15;fixed;1,0;1500;1800,0;1080,0;0,0;0,0;0,0;Reference
+16;fixed;1,0;1500;1800,0;780,0;0,0;0,0;0,0;Reference
+17;fixed;1,0;1500;1800,0;480,0;0,0;0,0;0,0;Reference
+18;fixed;1,0;1500;1800,0;180,0;0,0;0,0;0,0;Reference
+19;fixed;1,0;1500;1680,0;0,0;0,0;0,0;0,0;Reference
+20;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+21;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+22;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+23;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+24;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+25;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+26;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+27;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+28;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+29;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+30;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+31;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+32;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+33;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+34;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+35;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+36;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+37;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+38;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+39;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+40;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+41;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+42;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+43;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+44;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+45;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+46;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+47;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+48;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+49;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+50;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+51;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+52;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+53;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+54;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+55;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+56;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+57;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+58;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+59;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+60;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+61;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+62;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+63;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+64;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+65;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+66;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+67;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+68;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+69;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+70;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+71;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+72;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+73;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+74;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+75;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+76;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+77;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+78;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+79;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+80;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+81;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+82;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+83;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+84;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+85;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+86;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+87;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+88;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference
+89;fixed;1,0;1500;1500,0;0,0;0,0;0,0;0,0;Reference

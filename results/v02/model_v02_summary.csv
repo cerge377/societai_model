@@ -1,0 +1,5 @@
+variant;providers;skills;discarded_kg_per_farm;damage_eur_per_farm;damage_eur_region;first_discard_day;lowest_operability
+Main scenario;few;eroded;5490;2745;10430316;6,0;0,37
+Diverse providers;many;eroded;1095;548;2080500;6,0;0,37
+Practiced fallbacks;few;intact;150;75;285000;12,0;0,487
+Reference;many;intact;0;0;0;;0,487
