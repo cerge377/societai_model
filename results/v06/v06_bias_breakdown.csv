@@ -1,0 +1,49 @@
+skills;error_growth;harm_per_error;biases;cost_of_misjudgment_days;days_kept_too_long
+eroded;0,0;1;misjudged harm only;0,0;0,0
+eroded;0,0;1;status-quo bias only;0,0;0,0
+eroded;0,0;1;decision lag only;0,0;0,0
+eroded;0,0;1;all three;0,0;0,0
+eroded;0,0;3;misjudged harm only;0,57;9,0
+eroded;0,0;3;status-quo bias only;0,35;6,0
+eroded;0,0;3;decision lag only;0,0;0,0
+eroded;0,0;3;all three;0,57;9,0
+eroded;0,0;5;misjudged harm only;2,24;7,0
+eroded;0,0;5;status-quo bias only;0,0;0,0
+eroded;0,0;5;decision lag only;0,21;1,0
+eroded;0,0;5;all three;3,3;10,0
+eroded;0,05;1;misjudged harm only;0,07;3,0
+eroded;0,05;1;status-quo bias only;0,14;2,0
+eroded;0,05;1;decision lag only;0,06;1,0
+eroded;0,05;1;all three;0,07;3,0
+eroded;0,05;3;misjudged harm only;1,1;5,0
+eroded;0,05;3;status-quo bias only;0,0;0,0
+eroded;0,05;3;decision lag only;0,05;1,0
+eroded;0,05;3;all three;2,44;8,0
+eroded;0,05;5;misjudged harm only;0,0;0,0
+eroded;0,05;5;status-quo bias only;0,0;0,0
+eroded;0,05;5;decision lag only;0,39;1,0
+eroded;0,05;5;all three;2,23;4,0
+intact;0,0;1;misjudged harm only;0,28;-2,0
+intact;0,0;1;status-quo bias only;0,28;-2,0
+intact;0,0;1;decision lag only;0,05;-1,0
+intact;0,0;1;all three;0,05;-1,0
+intact;0,0;3;misjudged harm only;0,0;0,0
+intact;0,0;3;status-quo bias only;0,0;0,0
+intact;0,0;3;decision lag only;0,05;1,0
+intact;0,0;3;all three;0,05;1,0
+intact;0,0;5;misjudged harm only;0,0;0,0
+intact;0,0;5;status-quo bias only;0,0;0,0
+intact;0,0;5;decision lag only;0,33;1,0
+intact;0,0;5;all three;0,33;1,0
+intact;0,05;1;misjudged harm only;0,24;-2,0
+intact;0,05;1;status-quo bias only;0,24;-2,0
+intact;0,05;1;decision lag only;0,02;-1,0
+intact;0,05;1;all three;0,02;-1,0
+intact;0,05;3;misjudged harm only;0,0;0,0
+intact;0,05;3;status-quo bias only;0,0;0,0
+intact;0,05;3;decision lag only;0,07;1,0
+intact;0,05;3;all three;0,07;1,0
+intact;0,05;5;misjudged harm only;0,0;0,0
+intact;0,05;5;status-quo bias only;0,0;0,0
+intact;0,05;5;decision lag only;0,37;1,0
+intact;0,05;5;all three;0,37;1,0
