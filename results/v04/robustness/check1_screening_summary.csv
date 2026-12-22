@@ -1,0 +1,9 @@
+message;baseline;lowest;lowest_when;highest;highest_when
+Switching off costs more than keeping (ratio > 1);4,853916666666667;0,7951301702604716;Error growth per day at max;9,697692307692309;Repair duration after detection at min
+Checking helps little without skills (best mix, eroded);367,71000000000004;0,0;Milk tank capacity at max;2646,76;Error growth per day at max
+Checking removes the damage with skills (best mix, intact);0,0;0,0;Milk per farm and day at min;180,6;Milk in tank at the start at max
+Silent failure: share from the combination;0,4757432110948597;0,25987276860450775;Switching share, many providers at min;0,8005333683083043;Milk tank capacity at max
+Cut-off: share from eroded skills alone;0,6247517037784923;0,2508754688776005;Alternatives left in a cut-off at max;1,0;Alternatives left in a cut-off at min
+Cut-off: share from the combination;0,16536253991944777;0,0;Alternatives left in a cut-off at min;0,5709164394369316;Alternatives left in a cut-off at max
+Week's warning saves (eroded skills);0,07490040715093116;0,032959789057350086;Switching share, expected at min;0,17229475956524587;Switching share, expected at max
+Week's warning saves (intact skills);0,6313725490196078;0,2144607843137255;Fallback capacity, intact skills at min;1,0;Milk tank capacity at max
