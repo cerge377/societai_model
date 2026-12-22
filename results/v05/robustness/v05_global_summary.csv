@@ -1,0 +1,12 @@
+conclusion;key;draws;holds_share;fails_mostly_when
+Eroded skills: switching off does more damage than keeping the faulty system;c1_switch_off_costs_more_eroded;1000;0,167;"Error growth per day high; Harm per wrong output high; Error rate of the AI system high"
+Same, with constant errors;c2_same_constant_errors;1000;0,564;"Harm per wrong output high; Error rate of the AI system high; Fallback capacity, expected high"
+Intact skills: switching off does less damage than keeping the system;c3_switch_off_cheaper_intact;1000;0,972;"Harm per wrong output low; Error growth per day low; Error rate of the AI system low"
+Tolerated deterioration is higher with low than with high fallback capacity;c4_threshold_rises_as_f_falls;1000;0,999;
+More harm per error lowers the tolerated deterioration;c5_threshold_falls_with_harm;1000;0,996;
+Keeping and checking does less damage with intact than with eroded skills;c6_checking_needs_skills;1000;1,0;
+Silent failure, switching off: the two dependencies amplify each other;c7_superadditive_switch_off;1000;0,992;"Repair duration after detection low; Switching time, many providers high; Error rate of the AI system low"
+Silent failure, best response: the two dependencies amplify each other;c8_superadditive_best;1000;0,993;"Repair duration after detection low; Switching time, many providers high; Error rate of the AI system low"
+Cut-off: a week's warning saves a larger share with intact skills;c9_warning_worth_more_with_skills;877;1,0;
+A later detection raises the damage;c10_detection_delay_raises_damage;1000;1,0;
+A day's detection delay costs more once wrong output does harm;c11_detection_matters_more_with_harm;992;1,0;
