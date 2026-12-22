@@ -1,0 +1,5 @@
+conclusion;key;draws;holds_share;fails_mostly_when
+Dangerous output (true harm >= 2), eroded skills: the faulty system runs longer than it should;d1_kept_too_long_dangerous_eroded;563;0,931;"Decision lag low; Switching time, many providers high; Error growth per day low"
+Dangerous output, intact skills: the system is still switched off before the repair;d2_switches_off_dangerous_intact;563;0,996;
+Misjudgment costs more with eroded than with intact skills (perception tied to skills);d3_misjudgment_costs_more_eroded_tied;958;0,823;"Error growth per day low; Harm per wrong output low; Repair duration after detection low"
+Same, with harm perception independent of skills;d4_misjudgment_costs_more_eroded_independent;952;0,78;"Error growth per day low; Harm per wrong output low; Repair duration after detection low"
