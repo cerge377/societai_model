@@ -1,0 +1,9 @@
+conclusion;key;draws;holds_share;fails_mostly_when
+Eroded skills: a correctly set rule does at least as well as case-by-case decisions;r1_rule_not_worse_eroded;1000;0,99;"Repair duration after detection low; Wrong output noticed without skills high; Error growth per day low"
+Intact skills: same;r2_rule_not_worse_intact;1000;0,861;"Decision lag low; Harm per wrong output low; Milk tank capacity low"
+Eroded skills: a rule calibrated to observation does at least as well as case by case;r3_calibrated_not_worse_eroded;1000;0,948;"Error growth per day low; Repair duration after detection low; Switching time, expected high"
+A rule helps more with eroded than with intact skills (where it helps at all);r4_rule_helps_more_eroded;926;0,896;"Error growth per day low; Harm per wrong output low; Repair duration after detection low"
+Eroded skills: a rule set with a wrong harm estimate (× 0.25 to × 4) still does at least as well as case by case;r5_misset_rule_not_worse_eroded;1000;0,979;"Error growth per day low; Harm estimate at planning time high; Fallback capacity, intact skills low"
+Eroded skills with a calibrated rule still do more damage than intact skills deciding case by case;r6_skills_still_needed;1000;0,987;"Fallback capacity, intact skills low; Detection day, expected low; Fallback capacity, expected high"
+Same as r3, with noticing independent of skills;r7_calibrated_not_worse_eroded_indep;1000;0,943;"Error growth per day low; Repair duration after detection low; Switching share, expected high"
+Low true harm (< 1): a too-strict rule (harm × 4) does more damage than case by case;r8_too_strict_costs_low_harm;215;0,14;"Error growth per day high; Harm per wrong output low; Repair duration after detection high"
